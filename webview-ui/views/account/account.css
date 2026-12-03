@@ -1,0 +1,528 @@
+.plan-account {
+  overflow: auto;
+  padding: 14px 18px 18px;
+}
+.plan-account-signin {
+  max-width: 580px;
+}
+.plan-account-site {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 14px;
+}
+.plan-account-site p {
+  margin: 0;
+  color: var(--plan-muted);
+}
+.plan-account-steps {
+  display: grid;
+  gap: 16px;
+  margin: 14px 0 0;
+  padding-inline-start: 24px;
+  list-style: decimal;
+}
+.plan-account-steps h2 {
+  margin: 0 0 6px;
+  font-size: 13px;
+  font-weight: 600;
+}
+.plan-account-steps ul {
+  display: grid;
+  gap: 4px;
+  padding-inline-start: 18px;
+  list-style: disc;
+}
+.plan-account-cookie-fields {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+.plan-account-cookie-fields > div {
+  min-width: 0;
+}
+.plan-account-cookie-fields > :last-child {
+  flex: 1 1 180px;
+}
+.plan-account-cookie-fields label {
+  display: block;
+  margin-bottom: 4px;
+}
+.plan-account-cookie-fields :is(select, textarea) {
+  display: block;
+  width: 100%;
+  padding: 8px;
+  border: 1px solid var(--vscode-input-border, var(--plan-line));
+  border-radius: 4px;
+  background: var(--vscode-input-background, var(--plan-card));
+  color: var(--vscode-input-foreground, var(--plan-fg));
+  font-family: var(--vscode-editor-font-family, monospace);
+}
+.plan-account-cookie-fields textarea {
+  resize: vertical;
+}
+.plan-account-cookie-fields textarea::placeholder {
+  color: var(--vscode-input-placeholderForeground, var(--plan-muted));
+}
+.plan-account-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.plan-account-actions button {
+  min-height: 28px;
+  padding: 3px 10px;
+  border: 1px solid var(--vscode-contrastBorder, transparent);
+  border-radius: 4px;
+  background: var(--vscode-button-secondaryBackground, var(--plan-card));
+  color: var(--vscode-button-secondaryForeground, var(--plan-fg));
+}
+.plan-account-actions button:hover:not(:disabled) {
+  background: var(--vscode-button-secondaryHoverBackground, var(--plan-hover));
+}
+.plan-account-actions button.primary {
+  background: var(--vscode-button-background, #2786df);
+  color: var(--vscode-button-foreground, #fff);
+}
+.plan-account-actions button.primary:hover:not(:disabled) {
+  background: var(--vscode-button-hoverBackground, #196bb7);
+}
+.plan-account-actions button:focus-visible,
+.plan-account-cookie-fields :is(select, textarea):focus-visible {
+  outline: 1px solid var(--vscode-focusBorder, #2786df);
+  outline-offset: 2px;
+}
+.plan-account-actions button:disabled {
+  opacity: 0.65;
+}
+.plan-account :is(.plan-loading, .plan-error) {
+  padding-inline: 0;
+}
+.plan-profile-area {
+  max-width: 580px;
+}
+.plan-profile-section {
+  padding: 14px 0;
+  border-block-start: 1px solid var(--plan-line);
+}
+.plan-profile-summary {
+  padding-block-start: 0;
+  border-block-start: 0;
+}
+.plan-profile-section h2 {
+  margin: 0 0 10px;
+  font-size: 13px;
+  font-weight: 600;
+}
+.plan-profile-note {
+  margin: 0 0 8px;
+  color: var(--plan-muted);
+}
+.plan-profile-identity {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  overflow-wrap: anywhere;
+}
+.plan-profile-identity-copy {
+  flex: 1;
+  min-width: 0;
+}
+.plan-profile-identity > .plan-toolbar-more > .plan-tool-button {
+  min-width: 38px;
+  min-height: 30px;
+}
+.plan-profile-identity strong {
+  display: block;
+  font-size: 15px;
+  font-weight: 600;
+}
+.plan-profile-identity p {
+  margin: 0;
+  color: var(--plan-muted);
+}
+.plan-profile-avatar {
+  position: relative;
+  display: grid;
+  flex: none;
+  width: 44px;
+  height: 44px;
+  overflow: hidden;
+  place-items: center;
+  border-radius: 8px;
+  background: var(--plan-card);
+  font-size: 19px;
+  font-weight: 600;
+}
+.plan-profile-avatar img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  background: #fff;
+}
+.plan-profile-identity a.plan-profile-name-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  max-width: 100%;
+  color: var(--plan-fg);
+  text-decoration: none;
+  border-radius: 3px;
+  transition: color 0.15s ease;
+}
+.plan-profile-identity a.plan-profile-name-link strong {
+  display: inline;
+}
+.plan-profile-external-icon {
+  flex: none;
+  color: var(--plan-muted);
+  opacity: 0.45;
+  transition: opacity 0.15s ease, transform 0.15s ease, color 0.15s ease;
+}
+.plan-profile-identity a.plan-profile-name-link:hover {
+  color: var(--plan-blue);
+  text-decoration: none;
+}
+.plan-profile-identity a.plan-profile-name-link:hover .plan-profile-external-icon {
+  opacity: 1;
+  color: var(--plan-blue);
+  transform: translate(1.5px, -1.5px);
+}
+.plan-profile-identity a.plan-profile-name-link:focus:not(:focus-visible) {
+  outline: none;
+}
+.plan-profile-identity a.plan-profile-name-link:focus-visible {
+  outline: 1px solid var(--vscode-focusBorder, #2786df);
+  outline-offset: 2px;
+}
+.plan-profile-stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 20px;
+  margin: 10px 0 0;
+}
+.plan-profile-stats > div {
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+}
+.plan-profile-stats dt {
+  color: var(--plan-muted);
+}
+.plan-profile-stats dd {
+  margin: 0;
+  font-variant-numeric: tabular-nums;
+}
+.plan-progress-card {
+  --plan-progress-easy: var(--vscode-charts-green, #20865f);
+  --plan-progress-medium: var(--vscode-charts-yellow, #a56b12);
+  --plan-progress-hard: var(--vscode-charts-red, #d45454);
+  --plan-progress-neutral: var(--vscode-charts-foreground, var(--plan-muted));
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-around;
+  gap: 10px 18px;
+  padding: 12px;
+  border: 1px solid var(--plan-line);
+  border-radius: 8px;
+  font-variant-numeric: tabular-nums;
+}
+.plan-progress-graphic {
+  display: grid;
+  justify-items: center;
+  flex: 1 1 146px;
+  min-width: 0;
+}
+.plan-progress-hover {
+  display: grid;
+  place-items: center;
+  width: 100%;
+}
+.plan-progress-gauge {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: min(100%, 158px);
+  aspect-ratio: 1;
+}
+@property --plan-arc-start {
+  syntax: "<angle>";
+  inherits: false;
+  initial-value: 0deg;
+}
+@property --plan-arc-length {
+  syntax: "<angle>";
+  inherits: false;
+  initial-value: 0deg;
+}
+.plan-progress-ring,
+.plan-progress-arc,
+.plan-progress-readout,
+.plan-progress-caption {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+.plan-progress-arc {
+  background: conic-gradient(from calc(142deg + var(--plan-arc-start)), currentColor var(--plan-arc-length), transparent var(--plan-arc-length));
+  -webkit-mask-image: radial-gradient(farthest-side, transparent calc(100% - 10px), #000 calc(100% - 9px), #000 calc(100% - 1px), transparent 100%);
+  mask-image: radial-gradient(farthest-side, transparent calc(100% - 10px), #000 calc(100% - 9px), #000 calc(100% - 1px), transparent 100%);
+  transition-property: --plan-arc-start, --plan-arc-length, color;
+  transition-duration: 400ms;
+  transition-timing-function: cubic-bezier(.6, 1.37, .81, .97);
+}
+.plan-progress-track {
+  opacity: 0.36;
+}
+.plan-progress-readout {
+  color: var(--plan-muted);
+  font-size: 12px;
+  text-align: center;
+}
+.plan-progress-caption {
+  opacity: 0;
+  transition: opacity 200ms cubic-bezier(.4, 0, .2, 1);
+}
+.plan-progress-caption[data-active="true"] {
+  opacity: 1;
+  transition-delay: 200ms;
+}
+.plan-progress-caption-center {
+  position: absolute;
+  inset-inline: 13px;
+  top: 50%;
+  display: grid;
+  justify-items: center;
+  transform: translateY(-50%);
+}
+.plan-progress-readout strong {
+  color: var(--plan-fg);
+  font-size: 24px;
+  font-weight: 650;
+  line-height: 1.15;
+}
+.plan-progress-secondary {
+  position: absolute;
+  inset-inline: 13px;
+  bottom: 16%;
+  font-size: 11px;
+}
+@media (prefers-reduced-motion: reduce) {
+  .plan-progress-arc,
+  .plan-progress-caption {
+    transition: none;
+  }
+}
+.plan-progress-difficulties {
+  display: grid;
+  flex: 0 1 92px;
+  min-width: 0;
+  gap: 8px;
+  margin: 0;
+}
+.plan-progress-difficulties > div {
+  display: grid;
+  align-content: center;
+  gap: 2px;
+  min-height: 44px;
+  padding: 6px 8px;
+  border-radius: 6px;
+  background: var(--plan-card);
+  line-height: 1.2;
+  text-align: center;
+}
+.plan-progress-gauge:focus-visible,
+.plan-progress-difficulties > div:focus-visible {
+  outline: 1px solid var(--vscode-focusBorder, #2786df);
+}
+.plan-progress-difficulties [data-tone="easy"] dt {
+  color: #00796f;
+}
+.plan-progress-difficulties [data-tone="medium"] dt {
+  color: #8f5a00;
+}
+.plan-progress-difficulties [data-tone="hard"] dt {
+  color: #bf2d2a;
+}
+.vscode-dark .plan-progress-difficulties [data-tone="easy"] dt {
+  color: #39c5bd;
+}
+.vscode-dark .plan-progress-difficulties [data-tone="medium"] dt {
+  color: #eab74b;
+}
+.vscode-dark .plan-progress-difficulties [data-tone="hard"] dt {
+  color: #ff6964;
+}
+.vscode-high-contrast .plan-progress-difficulties dt {
+  color: var(--plan-fg);
+}
+.plan-progress-difficulties dt {
+  font-size: 12px;
+  font-weight: 600;
+}
+.plan-progress-difficulties dd {
+  margin: 0;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+.plan-calendar {
+  --plan-calendar-accent: var(--vscode-charts-blue, var(--plan-blue));
+  container: plan-calendar / inline-size;
+}
+.plan-calendar-header,
+.plan-calendar-footer,
+.plan-calendar-error {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 12px;
+}
+.plan-calendar-header,
+.plan-calendar-footer {
+  justify-content: space-between;
+}
+.plan-calendar-header {
+  margin-bottom: 10px;
+}
+.plan-calendar-header h2 {
+  margin: 0;
+}
+.plan-calendar-header select {
+  appearance: auto;
+  max-width: 100%;
+  min-height: 25px;
+  padding: 2px 6px;
+  border: 1px solid var(--vscode-dropdown-border, var(--plan-line));
+  border-radius: 4px;
+  background: var(--vscode-dropdown-background, var(--plan-card));
+  color: var(--vscode-dropdown-foreground, var(--plan-fg));
+  font: inherit;
+  font-size: 12px;
+}
+.plan-calendar-stats {
+  gap: 4px 14px;
+  margin: 0 0 6px;
+}
+.plan-calendar-stats dd {
+  font-weight: 600;
+}
+.plan-calendar-range,
+.plan-calendar-scroll-note,
+.plan-calendar-footer {
+  margin: 0;
+  color: var(--plan-muted);
+  font-size: 11px;
+}
+.plan-calendar-range {
+  overflow-wrap: anywhere;
+}
+.plan-calendar-scroll {
+  --plan-calendar-gap: 2px;
+  --plan-calendar-cell: clamp(
+    8px,
+    calc((100cqi - 16px - (var(--plan-calendar-max-weeks, 27) - 1) * var(--plan-calendar-gap)) / var(--plan-calendar-max-weeks, 27)),
+    16px
+  );
+  overflow-x: auto;
+  padding: 0 12px 5px 0;
+  margin-top: 8px;
+  scrollbar-width: thin;
+}
+.plan-calendar-segments {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: max-content;
+}
+.plan-calendar-grid {
+  display: grid;
+  grid-template-columns: repeat(var(--plan-calendar-weeks), var(--plan-calendar-cell));
+  grid-template-rows: 16px repeat(7, var(--plan-calendar-cell));
+  align-items: center;
+  gap: var(--plan-calendar-gap);
+  width: max-content;
+}
+.plan-calendar-month {
+  color: var(--plan-muted);
+  font-size: 10px;
+  line-height: 1;
+  white-space: nowrap;
+  grid-row: 1;
+  width: max-content;
+}
+.plan-calendar-day {
+  position: relative;
+  box-sizing: border-box;
+  width: var(--plan-calendar-cell);
+  height: var(--plan-calendar-cell);
+  padding: 0;
+  border: 1px solid var(--vscode-contrastBorder, transparent);
+  border-radius: 2px;
+  background: var(--plan-card);
+}
+.plan-calendar-day::before {
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: var(--plan-calendar-accent);
+  opacity: var(--plan-calendar-intensity, 0);
+  pointer-events: none;
+  content: "";
+}
+.plan-calendar-day[data-level="1"] {
+  --plan-calendar-intensity: 0.26;
+}
+.plan-calendar-day[data-level="2"] {
+  --plan-calendar-intensity: 0.48;
+}
+.plan-calendar-day[data-level="3"] {
+  --plan-calendar-intensity: 0.72;
+}
+.plan-calendar-day[data-level="4"] {
+  --plan-calendar-intensity: 1;
+}
+button.plan-calendar-day:hover,
+.plan-calendar :is(select, button):focus-visible {
+  outline: 1px solid var(--vscode-focusBorder, #2786df);
+  outline-offset: 1px;
+}
+.plan-calendar-day-detail {
+  margin: 0;
+  color: var(--plan-fg);
+  font-variant-numeric: tabular-nums;
+}
+.plan-calendar-key {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+}
+.plan-calendar-key .plan-calendar-day {
+  width: 10px;
+  height: 10px;
+}
+.plan-calendar-scroll-note {
+  margin-bottom: 4px;
+}
+@container plan-calendar (min-width: 280px) {
+  .plan-calendar-scroll-note {
+    display: none;
+  }
+}
+@container plan-calendar (min-width: 380px) {
+  .plan-calendar-scroll {
+    --plan-calendar-gap: 3px;
+  }
+  .plan-calendar-month {
+    font-size: 11px;
+  }
+}
+@container plan-calendar (min-width: 480px) {
+  .plan-calendar-scroll {
+    --plan-calendar-gap: 4px;
+  }
+}

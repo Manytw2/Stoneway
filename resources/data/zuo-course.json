@@ -1,0 +1,54 @@
+{
+  "byLeetCodeSlug": {
+    "koko-eating-bananas": [
+      {
+        "classId": "class051",
+        "classTitle": "算法讲解051【必备】二分答案法与相关题目",
+        "bvid": "BV1Mh4y1P7qE",
+        "startSec": 116,
+        "chapterTitle": "题目1：爱吃香蕉的珂珂",
+        "codePath": "src/class051/Code01_KokoEatingBananas.java"
+      }
+    ],
+    "split-array-largest-sum": [
+      {
+        "classId": "class051",
+        "classTitle": "算法讲解051【必备】二分答案法与相关题目",
+        "bvid": "BV1Mh4y1P7qE",
+        "startSec": 1647,
+        "chapterTitle": "题目2：画匠问题",
+        "codePath": "src/class051/Code02_SplitArrayLargestSum.java"
+      }
+    ],
+    "find-k-th-smallest-pair-distance": [
+      {
+        "classId": "class051",
+        "classTitle": "算法讲解051【必备】二分答案法与相关题目",
+        "bvid": "BV1Mh4y1P7qE",
+        "startSec": 4253,
+        "chapterTitle": "题目4：找出第k小的距离",
+        "codePath": "src/class051/Code04_FindKthSmallestPairDistance.java"
+      }
+    ],
+    "maximum-running-time-of-n-computers": [
+      {
+        "classId": "class051",
+        "classTitle": "算法讲解051【必备】二分答案法与相关题目",
+        "bvid": "BV1Mh4y1P7qE",
+        "startSec": 5280,
+        "chapterTitle": "题目5：同时运行n台电脑的最长时间",
+        "codePath": "src/class051/Code05_MaximumRunningTimeOfNComputers.java"
+      }
+    ],
+    "minimum-time-to-complete-trips": [
+      {
+        "classId": "class051",
+        "classTitle": "算法讲解051【必备】二分答案法与相关题目",
+        "bvid": "BV1Mh4y1P7qE",
+        "startSec": 6926,
+        "chapterTitle": "题目6：计算等位时间",
+        "codePath": "src/class051/Code06_WaitingTime2.java"
+      }
+    ]
+  }
+}

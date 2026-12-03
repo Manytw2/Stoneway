@@ -1,0 +1,22 @@
+#root {
+  height: 100%;
+}
+.plan-surface {
+  --plan-bg: var(--vscode-editor-background, #fff);
+  --plan-fg: var(--vscode-foreground, #262626);
+  --plan-muted: var(--vscode-descriptionForeground, #8c8c8c);
+  --plan-line: var(--vscode-panel-border, #ededed);
+  --plan-card: var(--vscode-textCodeBlock-background, #f5f5f6);
+  --plan-hover: var(--vscode-list-hoverBackground, #f1f1f1);
+  --plan-blue: var(--vscode-textLink-foreground, #2786df);
+  height: 100%;
+  color: var(--plan-fg);
+  background: var(--plan-bg);
+  font: 13px/1.6 var(--vscode-font-family, -apple-system, system-ui, sans-serif);
+}
+.plan-surface button {
+  font: inherit;
+}
+.plan-surface a {
+  color: var(--plan-blue);
+}

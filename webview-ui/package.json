@@ -1,0 +1,22 @@
+{
+  "name": "algorithm-vscode-webview",
+  "private": true,
+  "scripts": {
+    "build": "tsc --noEmit && node build.mjs"
+  },
+  "dependencies": {
+    "lucide-react": "1.6.0",
+    "qrcode-generator": "2.0.4",
+    "react": "19.2.4",
+    "react-dom": "19.2.4"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "4.2.2",
+    "@types/react": "19.2.14",
+    "@types/react-dom": "19.2.3",
+    "esbuild": "0.28.2",
+    "postcss": "8.5.34",
+    "tailwindcss": "4.2.2",
+    "typescript": "5.9.3"
+  }
+}

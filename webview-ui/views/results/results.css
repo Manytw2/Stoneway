@@ -1,0 +1,168 @@
+.plan-results {
+  display: flex;
+  flex-direction: column;
+}
+.plan-results-heading {
+  padding: 14px 18px 12px;
+  flex: none;
+}
+.plan-results-heading h1 {
+  font-size: 15px;
+  line-height: 22px;
+  margin: 0;
+  font-weight: 500;
+  overflow-wrap: anywhere;
+}
+.plan-results-heading p {
+  color: var(--plan-muted);
+  font-size: 11px;
+  margin: 3px 0 0;
+  overflow-wrap: anywhere;
+}
+
+.plan-tabs {
+  display: flex;
+  gap: 18px;
+  padding: 0 18px;
+  border-bottom: 1px solid var(--plan-line);
+  flex: none;
+}
+.plan-tabs > button {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+  height: 36px;
+  border-bottom: 2px solid transparent;
+  color: var(--plan-muted);
+  white-space: nowrap;
+  font-size: 13px;
+}
+.plan-tabs > button.selected {
+  color: var(--plan-fg);
+  border-bottom-color: #30b385;
+}
+.plan-tabs > button:first-child > svg {
+  color: #4fad59;
+}
+.plan-cases,
+.plan-report {
+  padding: 18px;
+  overflow: auto;
+  flex: 1;
+  min-height: 0;
+}
+.plan-case-tabs {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 22px;
+}
+.plan-case-tabs > button {
+  padding: 4px 12px;
+  border-radius: 6px;
+  color: var(--plan-muted);
+  font-size: 12px;
+}
+.plan-case-tabs > button.selected {
+  background: var(--plan-card);
+  color: var(--plan-fg);
+}
+.plan-case-tabs > button:hover {
+  background: var(--plan-hover);
+}
+.plan-cases > label {
+  display: block;
+  color: var(--plan-muted);
+  margin-bottom: 6px;
+  font-size: 12px;
+}
+.plan-cases > pre,
+.plan-report-section pre {
+  padding: 10px 12px;
+  background: var(--plan-card);
+  border-radius: 6px;
+  font:
+    12px/20px "LeetCode Menlo",
+    Menlo,
+    monospace;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  margin: 0 0 18px;
+}
+.plan-result-note {
+  color: var(--plan-muted);
+  font-size: 11px;
+  margin: 16px 0 0;
+}
+.plan-running {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 10px;
+  align-items: center;
+  justify-content: center;
+  color: var(--plan-muted);
+  padding: 24px;
+}
+.plan-running > .plan-spinner {
+  width: 20px;
+  height: 20px;
+}
+.plan-running > strong {
+  font-size: 14px;
+  font-weight: 400;
+}
+.plan-running > span:last-child {
+  font-size: 12px;
+}
+.plan-report-context {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  color: var(--plan-muted);
+  font-size: 11px;
+  margin-bottom: 12px;
+}
+.plan-report-context strong {
+  font-weight: 400;
+  overflow-wrap: anywhere;
+}
+.plan-report h2 {
+  margin: 0 0 12px;
+  font-size: 20px;
+  line-height: 28px;
+  font-weight: 500;
+}
+.plan-report .accepted {
+  color: #2cbb5d;
+}
+.plan-report .rejected {
+  color: var(--vscode-errorForeground, #ef4743);
+}
+.plan-report-messages {
+  padding-left: 18px;
+  list-style: disc;
+  font-size: 13px;
+  margin: 0 0 22px;
+}
+.plan-report-section h3 {
+  font-weight: 500;
+  font-size: 12px;
+  color: var(--plan-muted);
+  margin: 16px 0 6px;
+}
+@media (max-width: 330px) {
+  .plan-tabs {
+    gap: 12px;
+    padding-inline: 12px;
+  }
+  .plan-tabs > button {
+    font-size: 12px;
+    gap: 4px;
+  }
+  .plan-cases,
+  .plan-report {
+    padding: 14px 12px;
+  }
+}
