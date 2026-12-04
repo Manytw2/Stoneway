@@ -2,7 +2,7 @@
     "name": "stoneway",
     "displayName": "Stoneway",
     "description": "沉浸式 VS Code 算法练习台，把力扣题库、题面与试跑提交整合进本地编辑器",
-    "version": "0.1.0",
+    "version": "0.1.1",
     "author": "Manytw2",
     "publisher": "Manytw2",
     "license": "MIT",

@@ -1,5 +1,1049 @@
 {
   "byLeetCodeSlug": {
+    "reverse-linked-list": [
+      {
+        "classId": "class009",
+        "classTitle": "算法讲解009【入门】单双链表及其反转-堆栈诠释",
+        "bvid": "BV1N94y1C7az",
+        "startSec": 0,
+        "chapterTitle": "整讲",
+        "codePath": "src/class009/ListReverse.java"
+      }
+    ],
+    "merge-two-sorted-lists": [
+      {
+        "classId": "class010",
+        "classTitle": "算法讲解010【入门】链表入门题目-合并两个有序链表",
+        "bvid": "BV1nm4y1W75L",
+        "startSec": 0,
+        "chapterTitle": "整讲",
+        "codePath": "src/class010/MergeTwoLists.java"
+      }
+    ],
+    "add-two-numbers": [
+      {
+        "classId": "class011",
+        "classTitle": "算法讲解011【入门】链表入门题目-两个链表相加",
+        "bvid": "BV1bh4y1r75d",
+        "startSec": 0,
+        "chapterTitle": "整讲",
+        "codePath": "src/class011/AddTwoNumbers.java"
+      }
+    ],
+    "partition-list": [
+      {
+        "classId": "class012",
+        "classTitle": "算法讲解012【入门】链表入门题目-划分链表",
+        "bvid": "BV1SV4y1i76r",
+        "startSec": 0,
+        "chapterTitle": "整讲",
+        "codePath": "src/class012/PartitionList.java"
+      }
+    ],
+    "design-circular-queue": [
+      {
+        "classId": "class013",
+        "classTitle": "算法讲解013【入门】队列和栈-链表、数组实现",
+        "bvid": "BV18X4y177vA",
+        "startSec": 1329,
+        "chapterTitle": "环形队列的实现",
+        "codePath": "src/class013/QueueStackAndCircularQueue.java"
+      }
+    ],
+    "implement-queue-using-stacks": [
+      {
+        "classId": "class014",
+        "classTitle": "算法讲解014【入门】队列和栈入门题目-栈和队列相互实现",
+        "bvid": "BV1E14y1B7j4",
+        "startSec": 0,
+        "chapterTitle": "整讲",
+        "codePath": "src/class014/ConvertQueueAndStack.java"
+      }
+    ],
+    "implement-stack-using-queues": [
+      {
+        "classId": "class014",
+        "classTitle": "算法讲解014【入门】队列和栈入门题目-栈和队列相互实现",
+        "bvid": "BV1E14y1B7j4",
+        "startSec": 0,
+        "chapterTitle": "整讲",
+        "codePath": "src/class014/ConvertQueueAndStack.java"
+      }
+    ],
+    "min-stack": [
+      {
+        "classId": "class015",
+        "classTitle": "算法讲解015【入门】栈的入门题目-最小栈",
+        "bvid": "BV15X4y177cM",
+        "startSec": 0,
+        "chapterTitle": "整讲",
+        "codePath": "src/class015/GetMinStack.java"
+      }
+    ],
+    "design-circular-deque": [
+      {
+        "classId": "class016",
+        "classTitle": "算法讲解016【入门】双端队列-双链表和固定数组实现",
+        "bvid": "BV1PM4y1p7N5",
+        "startSec": 0,
+        "chapterTitle": "双端队列介绍和实现",
+        "codePath": "src/class016/CircularDeque.java"
+      },
+      {
+        "classId": "class016",
+        "classTitle": "算法讲解016【入门】双端队列-双链表和固定数组实现",
+        "bvid": "BV1PM4y1p7N5",
+        "startSec": 720,
+        "chapterTitle": "固定数组实现",
+        "codePath": "src/class016/CircularDeque.java"
+      }
+    ],
+    "binary-tree-preorder-traversal": [
+      {
+        "classId": "class018",
+        "classTitle": "算法讲解018【入门】二叉树遍历的非递归实现和复杂度分析",
+        "bvid": "BV15P411t7e2",
+        "startSec": 0,
+        "chapterTitle": "先序迭代遍历",
+        "codePath": "src/class018/BinaryTreeTraversalIteration.java"
+      }
+    ],
+    "binary-tree-inorder-traversal": [
+      {
+        "classId": "class018",
+        "classTitle": "算法讲解018【入门】二叉树遍历的非递归实现和复杂度分析",
+        "bvid": "BV15P411t7e2",
+        "startSec": 272,
+        "chapterTitle": "中序迭代遍历",
+        "codePath": "src/class018/BinaryTreeTraversalIteration.java"
+      }
+    ],
+    "binary-tree-postorder-traversal": [
+      {
+        "classId": "class018",
+        "classTitle": "算法讲解018【入门】二叉树遍历的非递归实现和复杂度分析",
+        "bvid": "BV15P411t7e2",
+        "startSec": 1179,
+        "chapterTitle": "后序迭代遍历-两个栈",
+        "codePath": "src/class018/BinaryTreeTraversalIteration.java"
+      },
+      {
+        "classId": "class018",
+        "classTitle": "算法讲解018【入门】二叉树遍历的非递归实现和复杂度分析",
+        "bvid": "BV15P411t7e2",
+        "startSec": 1473,
+        "chapterTitle": "后序迭代遍历-一个栈",
+        "codePath": "src/class018/BinaryTreeTraversalIteration.java"
+      }
+    ],
+    "sort-an-array": [
+      {
+        "classId": "class021",
+        "classTitle": "算法讲解021【必备】归并排序",
+        "bvid": "BV1wu411p7r7",
+        "startSec": 0,
+        "chapterTitle": "原理和递归实现",
+        "codePath": "src/class021/Code02_MergeSort.java"
+      },
+      {
+        "classId": "class021",
+        "classTitle": "算法讲解021【必备】归并排序",
+        "bvid": "BV1wu411p7r7",
+        "startSec": 1500,
+        "chapterTitle": "非递归实现",
+        "codePath": "src/class021/Code02_MergeSort.java"
+      },
+      {
+        "classId": "class023",
+        "classTitle": "算法讲解023【必备】随机快速排序",
+        "bvid": "BV1cc411F7Y6",
+        "startSec": 0,
+        "chapterTitle": "快速排序过程讲解",
+        "codePath": "src/class023/Code02_QuickSort.java"
+      },
+      {
+        "classId": "class023",
+        "classTitle": "算法讲解023【必备】随机快速排序",
+        "bvid": "BV1cc411F7Y6",
+        "startSec": 1582,
+        "chapterTitle": "partition函数优化",
+        "codePath": "src/class023/Code02_QuickSort.java"
+      },
+      {
+        "classId": "class025",
+        "classTitle": "算法讲解025【必备】堆结构和堆排序",
+        "bvid": "BV1fu4y1q77y",
+        "startSec": 2792,
+        "chapterTitle": "堆排序过程解析",
+        "codePath": "src/class025/Code02_HeapSort.java"
+      },
+      {
+        "classId": "class025",
+        "classTitle": "算法讲解025【必备】堆结构和堆排序",
+        "bvid": "BV1fu4y1q77y",
+        "startSec": 4485,
+        "chapterTitle": "从底到顶建堆",
+        "codePath": "src/class025/Code02_HeapSort.java"
+      },
+      {
+        "classId": "class028",
+        "classTitle": "算法讲解028【必备】基数排序",
+        "bvid": "BV1Lh4y1c7Aw",
+        "startSec": 234,
+        "chapterTitle": "基数排序过程详解",
+        "codePath": "src/class028/Code02_RadixSort.java"
+      }
+    ],
+    "reverse-pairs": [
+      {
+        "classId": "class022",
+        "classTitle": "算法讲解022【必备】归并分治",
+        "bvid": "BV1L14y1B7ef",
+        "startSec": 2412,
+        "chapterTitle": "归并分治巩固-两倍翻转对问题",
+        "codePath": "src/class022/Code02_ReversePairs.java"
+      }
+    ],
+    "kth-largest-element-in-an-array": [
+      {
+        "classId": "class024",
+        "classTitle": "算法讲解024【必备】随机选择算法",
+        "bvid": "BV1mN411b71K",
+        "startSec": 0,
+        "chapterTitle": "整讲",
+        "codePath": "src/class024/RandomizedSelect.java"
+      }
+    ],
+    "divide-intervals-into-minimum-number-of-groups": [
+      {
+        "classId": "class027",
+        "classTitle": "算法讲解027【必备】堆结构常见题",
+        "bvid": "BV1Gm4y1p7UE",
+        "startSec": 1027,
+        "chapterTitle": "题目2：线段最多重合问题",
+        "codePath": "src/class027/Code02_MaxCover.java"
+      }
+    ],
+    "meeting-rooms-ii": [
+      {
+        "classId": "class027",
+        "classTitle": "算法讲解027【必备】堆结构常见题",
+        "bvid": "BV1Gm4y1p7UE",
+        "startSec": 1027,
+        "chapterTitle": "题目2：线段最多重合问题",
+        "codePath": "src/class027/Code02_MaxCover.java"
+      },
+      {
+        "classId": "class089",
+        "classTitle": "算法讲解089【必备】贪心经典题目专题1",
+        "bvid": "BV1be41167yw",
+        "startSec": 3471,
+        "chapterTitle": "4，会议室问题",
+        "codePath": "src/class089/Code04_MeetingRoomsII.java"
+      }
+    ],
+    "minimum-operations-to-halve-array-sum": [
+      {
+        "classId": "class027",
+        "classTitle": "算法讲解027【必备】堆结构常见题",
+        "bvid": "BV1Gm4y1p7UE",
+        "startSec": 2681,
+        "chapterTitle": "题目3：累加和减半的最少操作次数",
+        "codePath": "src/class027/Code03_MinimumOperationsToHalveArraySum.java"
+      }
+    ],
+    "missing-number": [
+      {
+        "classId": "class030",
+        "classTitle": "算法讲解030【必备】异或运算的骚操作",
+        "bvid": "BV1LN411z7nu",
+        "startSec": 2418,
+        "chapterTitle": "题目3：找到缺失的数字",
+        "codePath": "src/class030/Code03_MissingNumber.java"
+      }
+    ],
+    "single-number": [
+      {
+        "classId": "class030",
+        "classTitle": "算法讲解030【必备】异或运算的骚操作",
+        "bvid": "BV1LN411z7nu",
+        "startSec": 2723,
+        "chapterTitle": "题目4：找唯一的出现奇数次的数",
+        "codePath": "src/class030/Code04_SingleNumber.java"
+      }
+    ],
+    "single-number-iii": [
+      {
+        "classId": "class030",
+        "classTitle": "算法讲解030【必备】异或运算的骚操作",
+        "bvid": "BV1LN411z7nu",
+        "startSec": 3039,
+        "chapterTitle": "题目5：找唯二的出现奇数次的数",
+        "codePath": "src/class030/Code05_DoubleNumber1.java"
+      }
+    ],
+    "single-number-ii": [
+      {
+        "classId": "class030",
+        "classTitle": "算法讲解030【必备】异或运算的骚操作",
+        "bvid": "BV1LN411z7nu",
+        "startSec": 4022,
+        "chapterTitle": "题目6：找唯一的出现次数少于m的数",
+        "codePath": "src/class030/Code06_OneKindNumberLessMtimes.java"
+      }
+    ],
+    "power-of-two": [
+      {
+        "classId": "class031",
+        "classTitle": "算法讲解031【必备】位运算的骚操作",
+        "bvid": "BV1ch4y1Q7vd",
+        "startSec": 123,
+        "chapterTitle": "题目1：判断是不是2的幂",
+        "codePath": "src/class031/Code01_PowerOfTwo.java"
+      }
+    ],
+    "power-of-three": [
+      {
+        "classId": "class031",
+        "classTitle": "算法讲解031【必备】位运算的骚操作",
+        "bvid": "BV1ch4y1Q7vd",
+        "startSec": 251,
+        "chapterTitle": "题目2：判断是不是3的幂",
+        "codePath": "src/class031/Code02_PowerOfThree.java"
+      }
+    ],
+    "bitwise-and-of-numbers-range": [
+      {
+        "classId": "class031",
+        "classTitle": "算法讲解031【必备】位运算的骚操作",
+        "bvid": "BV1ch4y1Q7vd",
+        "startSec": 929,
+        "chapterTitle": "题目4：范围内所有数字&的结果",
+        "codePath": "src/class031/Code04_LeftToRightAnd.java"
+      }
+    ],
+    "reverse-bits": [
+      {
+        "classId": "class031",
+        "classTitle": "算法讲解031【必备】位运算的骚操作",
+        "bvid": "BV1ch4y1Q7vd",
+        "startSec": 1506,
+        "chapterTitle": "题目5：逆序二进制的状态",
+        "codePath": "src/class031/Code05_ReverseBits.java"
+      }
+    ],
+    "hamming-distance": [
+      {
+        "classId": "class031",
+        "classTitle": "算法讲解031【必备】位运算的骚操作",
+        "bvid": "BV1ch4y1Q7vd",
+        "startSec": 2582,
+        "chapterTitle": "题目6：二进制中有几个1",
+        "codePath": "src/class031/Code06_CountOnesBinarySystem.java"
+      }
+    ],
+    "design-bitset": [
+      {
+        "classId": "class032",
+        "classTitle": "算法讲解032【必备】位图",
+        "bvid": "BV1yr4y1Z7jb",
+        "startSec": 2624,
+        "chapterTitle": "实现更多操作并且在线测试验证",
+        "codePath": "src/class032/Code02_DesignBitsetTest.java"
+      }
+    ],
+    "divide-two-integers": [
+      {
+        "classId": "class033",
+        "classTitle": "算法讲解033【必备】位运算实现加减乘除",
+        "bvid": "BV1up4y1g7d8",
+        "startSec": 1378,
+        "chapterTitle": "位运算实现除法",
+        "codePath": "src/class033/BitOperationAddMinusMultiplyDivide.java"
+      }
+    ],
+    "intersection-of-two-linked-lists": [
+      {
+        "classId": "class034",
+        "classTitle": "算法讲解034【必备】链表高频题目和必备技巧",
+        "bvid": "BV1A14y1i7GY",
+        "startSec": 244,
+        "chapterTitle": "题目1：两个链表相交的第一个节点",
+        "codePath": "src/class034/Code01_IntersectionOfTwoLinkedLists.java"
+      }
+    ],
+    "reverse-nodes-in-k-group": [
+      {
+        "classId": "class034",
+        "classTitle": "算法讲解034【必备】链表高频题目和必备技巧",
+        "bvid": "BV1A14y1i7GY",
+        "startSec": 838,
+        "chapterTitle": "题目2：按组翻转链表",
+        "codePath": "src/class034/Code02_ReverseNodesInkGroup.java"
+      }
+    ],
+    "copy-list-with-random-pointer": [
+      {
+        "classId": "class034",
+        "classTitle": "算法讲解034【必备】链表高频题目和必备技巧",
+        "bvid": "BV1A14y1i7GY",
+        "startSec": 1755,
+        "chapterTitle": "题目3：复制带随机指针的链表",
+        "codePath": "src/class034/Code03_CopyListWithRandomPointer.java"
+      }
+    ],
+    "palindrome-linked-list": [
+      {
+        "classId": "class034",
+        "classTitle": "算法讲解034【必备】链表高频题目和必备技巧",
+        "bvid": "BV1A14y1i7GY",
+        "startSec": 2624,
+        "chapterTitle": "题目4：判断链表是否是回文结构",
+        "codePath": "src/class034/Code04_PalindromeLinkedList.java"
+      }
+    ],
+    "linked-list-cycle-ii": [
+      {
+        "classId": "class034",
+        "classTitle": "算法讲解034【必备】链表高频题目和必备技巧",
+        "bvid": "BV1A14y1i7GY",
+        "startSec": 3366,
+        "chapterTitle": "题目5：链表第一个入环节点",
+        "codePath": "src/class034/Code05_LinkedListCycleII.java"
+      }
+    ],
+    "sort-list": [
+      {
+        "classId": "class034",
+        "classTitle": "算法讲解034【必备】链表高频题目和必备技巧",
+        "bvid": "BV1A14y1i7GY",
+        "startSec": 3838,
+        "chapterTitle": "题目6：链表排序",
+        "codePath": "src/class034/Code06_SortList.java"
+      }
+    ],
+    "lru-cache": [
+      {
+        "classId": "class035",
+        "classTitle": "算法讲解035【必备】数据结构设计高频题",
+        "bvid": "BV1nF411y7rD",
+        "startSec": 638,
+        "chapterTitle": "题目2：实现LRU结构",
+        "codePath": "src/class035/Code02_LRU.java"
+      }
+    ],
+    "insert-delete-getrandom-o1": [
+      {
+        "classId": "class035",
+        "classTitle": "算法讲解035【必备】数据结构设计高频题",
+        "bvid": "BV1nF411y7rD",
+        "startSec": 1782,
+        "chapterTitle": "题目3：插删随O(1)的结构",
+        "codePath": "src/class035/Code03_InsertDeleteRandom.java"
+      }
+    ],
+    "insert-delete-getrandom-o1-duplicates-allowed": [
+      {
+        "classId": "class035",
+        "classTitle": "算法讲解035【必备】数据结构设计高频题",
+        "bvid": "BV1nF411y7rD",
+        "startSec": 2431,
+        "chapterTitle": "题目4：插删随O(1)的结构加强版",
+        "codePath": "src/class035/Code04_InsertDeleteRandomDuplicatesAllowed.java"
+      }
+    ],
+    "find-median-from-data-stream": [
+      {
+        "classId": "class035",
+        "classTitle": "算法讲解035【必备】数据结构设计高频题",
+        "bvid": "BV1nF411y7rD",
+        "startSec": 3057,
+        "chapterTitle": "题目5：快速获得数据流的中位数",
+        "codePath": "src/class035/Code05_MedianFinder.java"
+      }
+    ],
+    "maximum-frequency-stack": [
+      {
+        "classId": "class035",
+        "classTitle": "算法讲解035【必备】数据结构设计高频题",
+        "bvid": "BV1nF411y7rD",
+        "startSec": 3558,
+        "chapterTitle": "题目6：最大频率栈",
+        "codePath": "src/class035/Code06_MaximumFrequencyStack.java"
+      }
+    ],
+    "all-oone-data-structure": [
+      {
+        "classId": "class035",
+        "classTitle": "算法讲解035【必备】数据结构设计高频题",
+        "bvid": "BV1nF411y7rD",
+        "startSec": 4225,
+        "chapterTitle": "题目7：全是O(1)的结构",
+        "codePath": "src/class035/Code07_AllO1.java"
+      }
+    ],
+    "binary-tree-level-order-traversal": [
+      {
+        "classId": "class036",
+        "classTitle": "算法讲解036【必备】二叉树高频题目-上-不含树型dp",
+        "bvid": "BV1Rp4y1g7ys",
+        "startSec": 0,
+        "chapterTitle": "题目1：bfs的两种方式",
+        "codePath": "src/class036/Code01_LevelOrderTraversal.java"
+      }
+    ],
+    "binary-tree-zigzag-level-order-traversal": [
+      {
+        "classId": "class036",
+        "classTitle": "算法讲解036【必备】二叉树高频题目-上-不含树型dp",
+        "bvid": "BV1Rp4y1g7ys",
+        "startSec": 1429,
+        "chapterTitle": "题目2：锯齿状遍历",
+        "codePath": "src/class036/Code02_ZigzagLevelOrderTraversal.java"
+      }
+    ],
+    "maximum-width-of-binary-tree": [
+      {
+        "classId": "class036",
+        "classTitle": "算法讲解036【必备】二叉树高频题目-上-不含树型dp",
+        "bvid": "BV1Rp4y1g7ys",
+        "startSec": 2179,
+        "chapterTitle": "题目3：最大特殊宽度",
+        "codePath": "src/class036/Code03_WidthOfBinaryTree1.java"
+      }
+    ],
+    "maximum-depth-of-binary-tree": [
+      {
+        "classId": "class036",
+        "classTitle": "算法讲解036【必备】二叉树高频题目-上-不含树型dp",
+        "bvid": "BV1Rp4y1g7ys",
+        "startSec": 2743,
+        "chapterTitle": "题目4：最大深度和最小深度",
+        "codePath": "src/class036/Code04_DepthOfBinaryTree.java"
+      }
+    ],
+    "minimum-depth-of-binary-tree": [
+      {
+        "classId": "class036",
+        "classTitle": "算法讲解036【必备】二叉树高频题目-上-不含树型dp",
+        "bvid": "BV1Rp4y1g7ys",
+        "startSec": 2743,
+        "chapterTitle": "题目4：最大深度和最小深度",
+        "codePath": "src/class036/Code04_DepthOfBinaryTree.java"
+      }
+    ],
+    "serialize-and-deserialize-binary-tree": [
+      {
+        "classId": "class036",
+        "classTitle": "算法讲解036【必备】二叉树高频题目-上-不含树型dp",
+        "bvid": "BV1Rp4y1g7ys",
+        "startSec": 3171,
+        "chapterTitle": "题目5：先序遍历序列化和反序列化",
+        "codePath": "src/class036/Code05_PreorderSerializeAndDeserialize.java"
+      },
+      {
+        "classId": "class036",
+        "classTitle": "算法讲解036【必备】二叉树高频题目-上-不含树型dp",
+        "bvid": "BV1Rp4y1g7ys",
+        "startSec": 3954,
+        "chapterTitle": "题目6：层序遍历序列化和反序列化",
+        "codePath": "src/class036/Code06_LevelorderSerializeAndDeserialize.java"
+      }
+    ],
+    "construct-binary-tree-from-preorder-and-inorder-traversal": [
+      {
+        "classId": "class036",
+        "classTitle": "算法讲解036【必备】二叉树高频题目-上-不含树型dp",
+        "bvid": "BV1Rp4y1g7ys",
+        "startSec": 4576,
+        "chapterTitle": "题目7：先序和中序结果重构二叉树",
+        "codePath": "src/class036/Code07_PreorderInorderBuildBinaryTree.java"
+      }
+    ],
+    "check-completeness-of-a-binary-tree": [
+      {
+        "classId": "class036",
+        "classTitle": "算法讲解036【必备】二叉树高频题目-上-不含树型dp",
+        "bvid": "BV1Rp4y1g7ys",
+        "startSec": 5374,
+        "chapterTitle": "题目8：判断完全二叉树",
+        "codePath": "src/class036/Code08_CompletenessOfBinaryTree.java"
+      }
+    ],
+    "count-complete-tree-nodes": [
+      {
+        "classId": "class036",
+        "classTitle": "算法讲解036【必备】二叉树高频题目-上-不含树型dp",
+        "bvid": "BV1Rp4y1g7ys",
+        "startSec": 5955,
+        "chapterTitle": "题目9：求完全二叉树节点个数",
+        "codePath": "src/class036/Code09_CountCompleteTreeNodes.java"
+      }
+    ],
+    "lowest-common-ancestor-of-a-binary-tree": [
+      {
+        "classId": "class037",
+        "classTitle": "算法讲解037【必备】二叉树高频题目-下-不含树型dp",
+        "bvid": "BV1194y16727",
+        "startSec": 104,
+        "chapterTitle": "题目1：普通二叉树上求解LCA",
+        "codePath": "src/class037/Code01_LowestCommonAncestor.java"
+      }
+    ],
+    "lowest-common-ancestor-of-a-binary-search-tree": [
+      {
+        "classId": "class037",
+        "classTitle": "算法讲解037【必备】二叉树高频题目-下-不含树型dp",
+        "bvid": "BV1194y16727",
+        "startSec": 924,
+        "chapterTitle": "题目2：搜索二叉树上求解LCA",
+        "codePath": "src/class037/Code02_LowestCommonAncestorBinarySearch.java"
+      }
+    ],
+    "path-sum-ii": [
+      {
+        "classId": "class037",
+        "classTitle": "算法讲解037【必备】二叉树高频题目-下-不含树型dp",
+        "bvid": "BV1194y16727",
+        "startSec": 1535,
+        "chapterTitle": "题目3：收集累加和为k的所有路径",
+        "codePath": "src/class037/Code03_PathSumII.java"
+      }
+    ],
+    "balanced-binary-tree": [
+      {
+        "classId": "class037",
+        "classTitle": "算法讲解037【必备】二叉树高频题目-下-不含树型dp",
+        "bvid": "BV1194y16727",
+        "startSec": 2524,
+        "chapterTitle": "题目4：判断平衡二叉树",
+        "codePath": "src/class037/Code04_BalancedBinaryTree.java"
+      }
+    ],
+    "validate-binary-search-tree": [
+      {
+        "classId": "class037",
+        "classTitle": "算法讲解037【必备】二叉树高频题目-下-不含树型dp",
+        "bvid": "BV1194y16727",
+        "startSec": 2961,
+        "chapterTitle": "题目5：判断搜索二叉树",
+        "codePath": "src/class037/Code05_ValidateBinarySearchTree.java"
+      }
+    ],
+    "trim-a-binary-search-tree": [
+      {
+        "classId": "class037",
+        "classTitle": "算法讲解037【必备】二叉树高频题目-下-不含树型dp",
+        "bvid": "BV1194y16727",
+        "startSec": 4071,
+        "chapterTitle": "题目6：修剪搜索二叉树",
+        "codePath": "src/class037/Code06_TrimBinarySearchTree.java"
+      }
+    ],
+    "house-robber-iii": [
+      {
+        "classId": "class037",
+        "classTitle": "算法讲解037【必备】二叉树高频题目-下-不含树型dp",
+        "bvid": "BV1194y16727",
+        "startSec": 4507,
+        "chapterTitle": "题目7：二叉树上的打家劫舍问题",
+        "codePath": "src/class037/Code07_HouseRobberIII.java"
+      }
+    ],
+    "subsets-ii": [
+      {
+        "classId": "class038",
+        "classTitle": "算法讲解038【必备】常见经典递归过程解析",
+        "bvid": "BV19m4y1n7mo",
+        "startSec": 1328,
+        "chapterTitle": "题目2：数组的全部组合",
+        "codePath": "src/class038/Code02_Combinations.java"
+      }
+    ],
+    "permutations": [
+      {
+        "classId": "class038",
+        "classTitle": "算法讲解038【必备】常见经典递归过程解析",
+        "bvid": "BV19m4y1n7mo",
+        "startSec": 2352,
+        "chapterTitle": "题目3：数组的全部排列",
+        "codePath": "src/class038/Code03_Permutations.java"
+      }
+    ],
+    "permutations-ii": [
+      {
+        "classId": "class038",
+        "classTitle": "算法讲解038【必备】常见经典递归过程解析",
+        "bvid": "BV19m4y1n7mo",
+        "startSec": 3796,
+        "chapterTitle": "题目4：数组的全部去重排列",
+        "codePath": "src/class038/Code04_PermutationWithoutRepetition.java"
+      }
+    ],
+    "basic-calculator-iii": [
+      {
+        "classId": "class039",
+        "classTitle": "算法讲解039【必备】嵌套类问题的递归解题套路",
+        "bvid": "BV1JP411p7KG",
+        "startSec": 0,
+        "chapterTitle": "题目1：表达式求值",
+        "codePath": "src/class039/Code01_BasicCalculatorIII.java"
+      }
+    ],
+    "decode-string": [
+      {
+        "classId": "class039",
+        "classTitle": "算法讲解039【必备】嵌套类问题的递归解题套路",
+        "bvid": "BV1JP411p7KG",
+        "startSec": 2422,
+        "chapterTitle": "题目2：字符串解码",
+        "codePath": "src/class039/Code02_DecodeString.java"
+      }
+    ],
+    "number-of-atoms": [
+      {
+        "classId": "class039",
+        "classTitle": "算法讲解039【必备】嵌套类问题的递归解题套路",
+        "bvid": "BV1JP411p7KG",
+        "startSec": 3085,
+        "chapterTitle": "题目3：分子式求原子数量",
+        "codePath": "src/class039/Code03_NumberOfAtoms.java"
+      }
+    ],
+    "n-queens-ii": [
+      {
+        "classId": "class040",
+        "classTitle": "算法讲解040【必备】N皇后问题-重点是位运算的版本",
+        "bvid": "BV1gr4y1R79Z",
+        "startSec": 0,
+        "chapterTitle": "n皇后问题用数组实现",
+        "codePath": "src/class040/NQueens.java"
+      },
+      {
+        "classId": "class040",
+        "classTitle": "算法讲解040【必备】N皇后问题-重点是位运算的版本",
+        "bvid": "BV1gr4y1R79Z",
+        "startSec": 1468,
+        "chapterTitle": "n皇后问题用位运算实现",
+        "codePath": "src/class040/NQueens.java"
+      }
+    ],
+    "nth-magical-number": [
+      {
+        "classId": "class041",
+        "classTitle": "算法讲解041【必备】最大公约数、同余原理",
+        "bvid": "BV1Wu4y1i7m3",
+        "startSec": 426,
+        "chapterTitle": "题目练习：第n个神奇的数字",
+        "codePath": "src/class041/Code02_NthMagicalNumber.java"
+      }
+    ],
+    "palindrome-number": [
+      {
+        "classId": "class043",
+        "classTitle": "算法讲解043【必备】根据数据量猜解法的技巧-天字第一号重要技巧",
+        "bvid": "BV1Cm4y1M72N",
+        "startSec": 0,
+        "chapterTitle": "整讲",
+        "codePath": "src/class043/Code03_IsPalindrome.java"
+      }
+    ],
+    "super-palindromes": [
+      {
+        "classId": "class043",
+        "classTitle": "算法讲解043【必备】根据数据量猜解法的技巧-天字第一号重要技巧",
+        "bvid": "BV1Cm4y1M72N",
+        "startSec": 1755,
+        "chapterTitle": "题目2：超级回文数的数目",
+        "codePath": "src/class043/Code02_SuperPalindromes.java"
+      },
+      {
+        "classId": "class043",
+        "classTitle": "算法讲解043【必备】根据数据量猜解法的技巧-天字第一号重要技巧",
+        "bvid": "BV1Cm4y1M72N",
+        "startSec": 3861,
+        "chapterTitle": "题目2的打表优化",
+        "codePath": "src/class043/Code02_SuperPalindromes.java"
+      }
+    ],
+    "implement-trie-ii-prefix-tree": [
+      {
+        "classId": "class044",
+        "classTitle": "算法讲解044【必备】前缀树原理和代码详解",
+        "bvid": "BV1Yu4y1Q7vR",
+        "startSec": 922,
+        "chapterTitle": "类描述方式实现前缀树",
+        "codePath": "src/class044/Code01_TrieTree.java"
+      },
+      {
+        "classId": "class044",
+        "classTitle": "算法讲解044【必备】前缀树原理和代码详解",
+        "bvid": "BV1Yu4y1Q7vR",
+        "startSec": 4239,
+        "chapterTitle": "字符种类很多的实现优化",
+        "codePath": "src/class044/Code01_TrieTree.java"
+      }
+    ],
+    "maximum-xor-of-two-numbers-in-an-array": [
+      {
+        "classId": "class045",
+        "classTitle": "算法讲解045【必备】前缀树的相关题目",
+        "bvid": "BV16h4y1K7Sp",
+        "startSec": 953,
+        "chapterTitle": "题目2：数组中两个数的最大异或值",
+        "codePath": "src/class045/Code02_TwoNumbersMaximumXor.java"
+      }
+    ],
+    "word-search-ii": [
+      {
+        "classId": "class045",
+        "classTitle": "算法讲解045【必备】前缀树的相关题目",
+        "bvid": "BV16h4y1K7Sp",
+        "startSec": 3225,
+        "chapterTitle": "题目3：二维数组中搜索单词",
+        "codePath": "src/class045/Code03_WordSearchII.java"
+      }
+    ],
+    "range-sum-query-immutable": [
+      {
+        "classId": "class046",
+        "classTitle": "算法讲解046【必备】构建前缀信息的技巧-解决子数组相关问题",
+        "bvid": "BV1Sj411q7fi",
+        "startSec": 0,
+        "chapterTitle": "题目1：构建前缀和数组来范围求和",
+        "codePath": "src/class046/Code01_PrefixSumArray.java"
+      }
+    ],
+    "subarray-sum-equals-k": [
+      {
+        "classId": "class046",
+        "classTitle": "算法讲解046【必备】构建前缀信息的技巧-解决子数组相关问题",
+        "bvid": "BV1Sj411q7fi",
+        "startSec": 1516,
+        "chapterTitle": "题目3：累加和为k的子数组数量",
+        "codePath": "src/class046/Code03_NumberOfSubarraySumEqualsAim.java"
+      }
+    ],
+    "longest-well-performing-interval": [
+      {
+        "classId": "class046",
+        "classTitle": "算法讲解046【必备】构建前缀信息的技巧-解决子数组相关问题",
+        "bvid": "BV1Sj411q7fi",
+        "startSec": 1883,
+        "chapterTitle": "题目5：表现良好的最长时间段",
+        "codePath": "src/class046/Code05_LongestWellPerformingInterval.java"
+      }
+    ],
+    "make-sum-divisible-by-p": [
+      {
+        "classId": "class046",
+        "classTitle": "算法讲解046【必备】构建前缀信息的技巧-解决子数组相关问题",
+        "bvid": "BV1Sj411q7fi",
+        "startSec": 2590,
+        "chapterTitle": "题目6：移除最短长度为了被p整除",
+        "codePath": "src/class046/Code06_MakeSumDivisibleByP.java"
+      }
+    ],
+    "find-the-longest-substring-containing-vowels-in-even-counts": [
+      {
+        "classId": "class046",
+        "classTitle": "算法讲解046【必备】构建前缀信息的技巧-解决子数组相关问题",
+        "bvid": "BV1Sj411q7fi",
+        "startSec": 3622,
+        "chapterTitle": "题目7：元音偶数次的最长子串长度",
+        "codePath": "src/class046/Code07_EvenCountsLongestSubarray.java"
+      }
+    ],
+    "corporate-flight-bookings": [
+      {
+        "classId": "class047",
+        "classTitle": "算法讲解047【必备】一维差分与等差数列差分",
+        "bvid": "BV1Gp4y1E7Jp",
+        "startSec": 0,
+        "chapterTitle": "一维差分原理和代码详解",
+        "codePath": "src/class047/Code01_CorporateFlightBookings.java"
+      }
+    ],
+    "range-sum-query-2d-immutable": [
+      {
+        "classId": "class048",
+        "classTitle": "算法讲解048【必备】二维前缀和、二维差分、离散化技巧",
+        "bvid": "BV1Wz4y1K74C",
+        "startSec": 0,
+        "chapterTitle": "二维前缀和原理和代码详解",
+        "codePath": "src/class048/Code01_PrefixSumMatrix.java"
+      }
+    ],
+    "largest-1-bordered-square": [
+      {
+        "classId": "class048",
+        "classTitle": "算法讲解048【必备】二维前缀和、二维差分、离散化技巧",
+        "bvid": "BV1Wz4y1K74C",
+        "startSec": 1348,
+        "chapterTitle": "练习题：边框是1的最大正方形",
+        "codePath": "src/class048/Code02_LargestOneBorderedSquare.java"
+      }
+    ],
+    "stamping-the-grid": [
+      {
+        "classId": "class048",
+        "classTitle": "算法讲解048【必备】二维前缀和、二维差分、离散化技巧",
+        "bvid": "BV1Wz4y1K74C",
+        "startSec": 3973,
+        "chapterTitle": "练习题：用邮票贴满网格图",
+        "codePath": "src/class048/Code04_StampingTheGrid.java"
+      }
+    ],
+    "xepqZ5": [
+      {
+        "classId": "class048",
+        "classTitle": "算法讲解048【必备】二维前缀和、二维差分、离散化技巧",
+        "bvid": "BV1Wz4y1K74C",
+        "startSec": 5030,
+        "chapterTitle": "离散化技巧：最强祝福力场",
+        "codePath": "src/class048/Code05_StrongestForceField.java"
+      }
+    ],
+    "minimum-size-subarray-sum": [
+      {
+        "classId": "class049",
+        "classTitle": "算法讲解049【必备】滑动窗口技巧与相关题目",
+        "bvid": "BV1DG411d7fh",
+        "startSec": 145,
+        "chapterTitle": "1，累加和>=k的最短子数组",
+        "codePath": "src/class049/Code01_MinimumSizeSubarraySum.java"
+      }
+    ],
+    "longest-substring-without-repeating-characters": [
+      {
+        "classId": "class049",
+        "classTitle": "算法讲解049【必备】滑动窗口技巧与相关题目",
+        "bvid": "BV1DG411d7fh",
+        "startSec": 916,
+        "chapterTitle": "2，无重复字符的最长子串",
+        "codePath": "src/class049/Code02_LongestSubstringWithoutRepeatingCharacters.java"
+      }
+    ],
+    "minimum-window-substring": [
+      {
+        "classId": "class049",
+        "classTitle": "算法讲解049【必备】滑动窗口技巧与相关题目",
+        "bvid": "BV1DG411d7fh",
+        "startSec": 2243,
+        "chapterTitle": "3，最小覆盖子串",
+        "codePath": "src/class049/Code03_MinimumWindowSubstring.java"
+      }
+    ],
+    "gas-station": [
+      {
+        "classId": "class049",
+        "classTitle": "算法讲解049【必备】滑动窗口技巧与相关题目",
+        "bvid": "BV1DG411d7fh",
+        "startSec": 3591,
+        "chapterTitle": "4，加油站的良好出发点",
+        "codePath": "src/class049/Code04_GasStation.java"
+      }
+    ],
+    "replace-the-substring-for-balanced-string": [
+      {
+        "classId": "class049",
+        "classTitle": "算法讲解049【必备】滑动窗口技巧与相关题目",
+        "bvid": "BV1DG411d7fh",
+        "startSec": 5308,
+        "chapterTitle": "5，替换子串得到平衡字符串",
+        "codePath": "src/class049/Code05_ReplaceTheSubstringForBalancedString.java"
+      }
+    ],
+    "subarrays-with-k-different-integers": [
+      {
+        "classId": "class049",
+        "classTitle": "算法讲解049【必备】滑动窗口技巧与相关题目",
+        "bvid": "BV1DG411d7fh",
+        "startSec": 5779,
+        "chapterTitle": "6，k个不同整数的子数组",
+        "codePath": "src/class049/Code06_SubarraysWithKDifferentIntegers.java"
+      }
+    ],
+    "longest-substring-with-at-least-k-repeating-characters": [
+      {
+        "classId": "class049",
+        "classTitle": "算法讲解049【必备】滑动窗口技巧与相关题目",
+        "bvid": "BV1DG411d7fh",
+        "startSec": 6566,
+        "chapterTitle": "7，至少k个重复字符的最长子串",
+        "codePath": "src/class049/Code07_LongestSubstringWithAtLeastKRepeating.java"
+      }
+    ],
+    "sort-array-by-parity-ii": [
+      {
+        "classId": "class050",
+        "classTitle": "算法讲解050【必备】双指针技巧与相关题目",
+        "bvid": "BV1V841167Rg",
+        "startSec": 107,
+        "chapterTitle": "题目1：奇偶数字归位",
+        "codePath": "src/class050/Code01_SortArrayByParityII.java"
+      }
+    ],
+    "find-the-duplicate-number": [
+      {
+        "classId": "class050",
+        "classTitle": "算法讲解050【必备】双指针技巧与相关题目",
+        "bvid": "BV1V841167Rg",
+        "startSec": 528,
+        "chapterTitle": "题目2：寻找重复数",
+        "codePath": "src/class050/Code02_FindTheDuplicateNumber.java"
+      }
+    ],
+    "trapping-rain-water": [
+      {
+        "classId": "class050",
+        "classTitle": "算法讲解050【必备】双指针技巧与相关题目",
+        "bvid": "BV1V841167Rg",
+        "startSec": 1203,
+        "chapterTitle": "题目3：接雨水",
+        "codePath": "src/class050/Code03_TrappingRainWater.java"
+      }
+    ],
+    "boats-to-save-people": [
+      {
+        "classId": "class050",
+        "classTitle": "算法讲解050【必备】双指针技巧与相关题目",
+        "bvid": "BV1V841167Rg",
+        "startSec": 2983,
+        "chapterTitle": "题目4：救生艇",
+        "codePath": "src/class050/Code04_BoatsToSavePeople.java"
+      }
+    ],
+    "container-with-most-water": [
+      {
+        "classId": "class050",
+        "classTitle": "算法讲解050【必备】双指针技巧与相关题目",
+        "bvid": "BV1V841167Rg",
+        "startSec": 3889,
+        "chapterTitle": "题目5：盛最多水的容器",
+        "codePath": "src/class050/Code05_ContainerWithMostWater.java"
+      }
+    ],
+    "heaters": [
+      {
+        "classId": "class050",
+        "classTitle": "算法讲解050【必备】双指针技巧与相关题目",
+        "bvid": "BV1V841167Rg",
+        "startSec": 4544,
+        "chapterTitle": "题目6：供暖器",
+        "codePath": "src/class050/Code06_Heaters.java"
+      }
+    ],
+    "first-missing-positive": [
+      {
+        "classId": "class050",
+        "classTitle": "算法讲解050【必备】双指针技巧与相关题目",
+        "bvid": "BV1V841167Rg",
+        "startSec": 5529,
+        "chapterTitle": "题目7：缺失的第一个正数",
+        "codePath": "src/class050/Code07_FirstMissingPositive.java"
+      }
+    ],
     "koko-eating-bananas": [
       {
         "classId": "class051",
@@ -48,6 +1092,1734 @@
         "startSec": 6926,
         "chapterTitle": "题目6：计算等位时间",
         "codePath": "src/class051/Code06_WaitingTime2.java"
+      }
+    ],
+    "daily-temperatures": [
+      {
+        "classId": "class052",
+        "classTitle": "算法讲解052【必备】单调栈-上",
+        "bvid": "BV1HH4y1X7T9",
+        "startSec": 3233,
+        "chapterTitle": "题目2：每日温度",
+        "codePath": "src/class052/Code02_DailyTemperatures.java"
+      }
+    ],
+    "sum-of-subarray-minimums": [
+      {
+        "classId": "class052",
+        "classTitle": "算法讲解052【必备】单调栈-上",
+        "bvid": "BV1HH4y1X7T9",
+        "startSec": 3825,
+        "chapterTitle": "题目3：子数组的最小值之和",
+        "codePath": "src/class052/Code03_SumOfSubarrayMinimums.java"
+      }
+    ],
+    "largest-rectangle-in-histogram": [
+      {
+        "classId": "class052",
+        "classTitle": "算法讲解052【必备】单调栈-上",
+        "bvid": "BV1HH4y1X7T9",
+        "startSec": 4980,
+        "chapterTitle": "题目4：柱状图中最大的矩形",
+        "codePath": "src/class052/Code04_LargestRectangleInHistogram.java"
+      }
+    ],
+    "maximal-rectangle": [
+      {
+        "classId": "class052",
+        "classTitle": "算法讲解052【必备】单调栈-上",
+        "bvid": "BV1HH4y1X7T9",
+        "startSec": 5835,
+        "chapterTitle": "题目5：全是1的最大矩形",
+        "codePath": "src/class052/Code05_MaximalRectangle.java"
+      }
+    ],
+    "maximum-width-ramp": [
+      {
+        "classId": "class053",
+        "classTitle": "算法讲解053【必备】单调栈-下",
+        "bvid": "BV1GH4y1D7TB",
+        "startSec": 143,
+        "chapterTitle": "题目1：最大宽度坡",
+        "codePath": "src/class053/Code01_MaximumWidthRamp.java"
+      }
+    ],
+    "remove-duplicate-letters": [
+      {
+        "classId": "class053",
+        "classTitle": "算法讲解053【必备】单调栈-下",
+        "bvid": "BV1GH4y1D7TB",
+        "startSec": 1331,
+        "chapterTitle": "题目2：去重字母使其字典序最小",
+        "codePath": "src/class053/Code02_RemoveDuplicateLetters.java"
+      }
+    ],
+    "steps-to-make-array-non-decreasing": [
+      {
+        "classId": "class053",
+        "classTitle": "算法讲解053【必备】单调栈-下",
+        "bvid": "BV1GH4y1D7TB",
+        "startSec": 2625,
+        "chapterTitle": "题目3：大鱼吃小鱼问题",
+        "codePath": "src/class053/Code03_BigFishEatSmallFish.java"
+      }
+    ],
+    "count-submatrices-with-all-ones": [
+      {
+        "classId": "class053",
+        "classTitle": "算法讲解053【必备】单调栈-下",
+        "bvid": "BV1GH4y1D7TB",
+        "startSec": 4111,
+        "chapterTitle": "题目4：统计全是1的子矩阵数量",
+        "codePath": "src/class053/Code04_CountSubmatricesWithAllOnes.java"
+      }
+    ],
+    "sliding-window-maximum": [
+      {
+        "classId": "class054",
+        "classTitle": "算法讲解054【必备】单调队列-上",
+        "bvid": "BV11h4y1w7Bu",
+        "startSec": 1419,
+        "chapterTitle": "题目1：单调队列模版题",
+        "codePath": "src/class054/Code01_SlidingWindowMaximum.java"
+      }
+    ],
+    "longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit": [
+      {
+        "classId": "class054",
+        "classTitle": "算法讲解054【必备】单调队列-上",
+        "bvid": "BV11h4y1w7Bu",
+        "startSec": 2868,
+        "chapterTitle": "题目2：绝对差不超过k的最长子数组",
+        "codePath": "src/class054/Code02_LongestSubarrayAbsoluteLimit.java"
+      }
+    ],
+    "shortest-subarray-with-sum-at-least-k": [
+      {
+        "classId": "class055",
+        "classTitle": "算法讲解055【必备】单调队列-下",
+        "bvid": "BV1y8411i7cY",
+        "startSec": 49,
+        "chapterTitle": "题目1：累加和>=k的最短子数组",
+        "codePath": "src/class055/Code01_ShortestSubarrayWithSumAtLeastK.java"
+      }
+    ],
+    "max-value-of-equation": [
+      {
+        "classId": "class055",
+        "classTitle": "算法讲解055【必备】单调队列-下",
+        "bvid": "BV1y8411i7cY",
+        "startSec": 2083,
+        "chapterTitle": "题目2：满足不等式的最大值",
+        "codePath": "src/class055/Code02_MaxValueOfEquation.java"
+      }
+    ],
+    "maximum-number-of-tasks-you-can-assign": [
+      {
+        "classId": "class055",
+        "classTitle": "算法讲解055【必备】单调队列-下",
+        "bvid": "BV1y8411i7cY",
+        "startSec": 3159,
+        "chapterTitle": "题目3：可以安排的最多任务数量",
+        "codePath": "src/class055/Code03_MaximumNumberOfTasksYouCanAssign.java"
+      }
+    ],
+    "couples-holding-hands": [
+      {
+        "classId": "class056",
+        "classTitle": "算法讲解056【必备】并查集-上",
+        "bvid": "BV1894y1W7Sb",
+        "startSec": 3115,
+        "chapterTitle": "3，情侣牵手",
+        "codePath": "src/class056/Code03_CouplesHoldingHands.java"
+      }
+    ],
+    "similar-string-groups": [
+      {
+        "classId": "class056",
+        "classTitle": "算法讲解056【必备】并查集-上",
+        "bvid": "BV1894y1W7Sb",
+        "startSec": 4132,
+        "chapterTitle": "4，相似字符串组",
+        "codePath": "src/class056/Code04_SimilarStringGroups.java"
+      }
+    ],
+    "number-of-islands": [
+      {
+        "classId": "class056",
+        "classTitle": "算法讲解056【必备】并查集-上",
+        "bvid": "BV1894y1W7Sb",
+        "startSec": 4663,
+        "chapterTitle": "5，岛屿数量",
+        "codePath": "src/class056/Code05_NumberOfIslands.java"
+      },
+      {
+        "classId": "class058",
+        "classTitle": "算法讲解058【必备】洪水填充",
+        "bvid": "BV1VF411S7RH",
+        "startSec": 59,
+        "chapterTitle": "题目1：洪水填充更快解决岛屿问题",
+        "codePath": "src/class058/Code01_NumberOfIslands.java"
+      }
+    ],
+    "most-stones-removed-with-same-row-or-column": [
+      {
+        "classId": "class057",
+        "classTitle": "算法讲解057【必备】并查集-下",
+        "bvid": "BV1Ny4y1F71J",
+        "startSec": 0,
+        "chapterTitle": "题目1：移除最多同行或同列的石头",
+        "codePath": "src/class057/Code01_MostStonesRemovedWithSameRowOrColumn.java"
+      }
+    ],
+    "find-all-people-with-secret": [
+      {
+        "classId": "class057",
+        "classTitle": "算法讲解057【必备】并查集-下",
+        "bvid": "BV1Ny4y1F71J",
+        "startSec": 708,
+        "chapterTitle": "题目2：找出知晓秘密的专家",
+        "codePath": "src/class057/Code02_FindAllPeopleWithSecret.java"
+      }
+    ],
+    "number-of-good-paths": [
+      {
+        "classId": "class057",
+        "classTitle": "算法讲解057【必备】并查集-下",
+        "bvid": "BV1Ny4y1F71J",
+        "startSec": 2142,
+        "chapterTitle": "题目3：好路径的数目",
+        "codePath": "src/class057/Code03_NumberOfGoodPaths.java"
+      }
+    ],
+    "minimize-malware-spread-ii": [
+      {
+        "classId": "class057",
+        "classTitle": "算法讲解057【必备】并查集-下",
+        "bvid": "BV1Ny4y1F71J",
+        "startSec": 5041,
+        "chapterTitle": "题目4：减少恶意软件的传播",
+        "codePath": "src/class057/Code04_MinimizeMalwareSpreadII.java"
+      }
+    ],
+    "surrounded-regions": [
+      {
+        "classId": "class058",
+        "classTitle": "算法讲解058【必备】洪水填充",
+        "bvid": "BV1VF411S7RH",
+        "startSec": 877,
+        "chapterTitle": "题目2：被围绕的区域",
+        "codePath": "src/class058/Code02_SurroundedRegions.java"
+      }
+    ],
+    "making-a-large-island": [
+      {
+        "classId": "class058",
+        "classTitle": "算法讲解058【必备】洪水填充",
+        "bvid": "BV1VF411S7RH",
+        "startSec": 1260,
+        "chapterTitle": "题目3：最大人工岛",
+        "codePath": "src/class058/Code03_MakingLargeIsland.java"
+      }
+    ],
+    "bricks-falling-when-hit": [
+      {
+        "classId": "class058",
+        "classTitle": "算法讲解058【必备】洪水填充",
+        "bvid": "BV1VF411S7RH",
+        "startSec": 2158,
+        "chapterTitle": "题目4：打砖块，洪水+时间倒流",
+        "codePath": "src/class058/Code04_BricksFallingWhenHit.java"
+      }
+    ],
+    "course-schedule-ii": [
+      {
+        "classId": "class059",
+        "classTitle": "算法讲解059【必备】建图、链式前向星、拓扑排序",
+        "bvid": "BV1rj411k7tS",
+        "startSec": 4231,
+        "chapterTitle": "题目2，拓扑排序模版代码",
+        "codePath": "src/class059/Code02_TopoSortDynamicLeetcode.java"
+      }
+    ],
+    "Jf1JuT": [
+      {
+        "classId": "class059",
+        "classTitle": "算法讲解059【必备】建图、链式前向星、拓扑排序",
+        "bvid": "BV1rj411k7tS",
+        "startSec": 5618,
+        "chapterTitle": "题目4，火星词典",
+        "codePath": "src/class059/Code04_AlienDictionary.java"
+      }
+    ],
+    "alien-dictionary": [
+      {
+        "classId": "class059",
+        "classTitle": "算法讲解059【必备】建图、链式前向星、拓扑排序",
+        "bvid": "BV1rj411k7tS",
+        "startSec": 5618,
+        "chapterTitle": "题目4，火星词典",
+        "codePath": "src/class059/Code04_AlienDictionary.java"
+      }
+    ],
+    "stamping-the-sequence": [
+      {
+        "classId": "class059",
+        "classTitle": "算法讲解059【必备】建图、链式前向星、拓扑排序",
+        "bvid": "BV1rj411k7tS",
+        "startSec": 6407,
+        "chapterTitle": "题目5，戳印序列",
+        "codePath": "src/class059/Code05_StampingTheSequence.java"
+      }
+    ],
+    "loud-and-rich": [
+      {
+        "classId": "class060",
+        "classTitle": "算法讲解060【必备】拓扑排序的扩展技巧",
+        "bvid": "BV12y4y1F79q",
+        "startSec": 1120,
+        "chapterTitle": "题目2：喧闹和富有",
+        "codePath": "src/class060/Code02_LoudAndRich.java"
+      }
+    ],
+    "parallel-courses-iii": [
+      {
+        "classId": "class060",
+        "classTitle": "算法讲解060【必备】拓扑排序的扩展技巧",
+        "bvid": "BV12y4y1F79q",
+        "startSec": 1983,
+        "chapterTitle": "题目3：并行课程问题",
+        "codePath": "src/class060/Code03_ParallelCoursesIII.java"
+      }
+    ],
+    "maximum-employees-to-be-invited-to-a-meeting": [
+      {
+        "classId": "class060",
+        "classTitle": "算法讲解060【必备】拓扑排序的扩展技巧",
+        "bvid": "BV12y4y1F79q",
+        "startSec": 2686,
+        "chapterTitle": "题目4：参加会议的最多员工数量",
+        "codePath": "src/class060/Code04_MaximumEmployeesToBeInvitedToAMeeting.java"
+      }
+    ],
+    "optimize-water-distribution-in-a-village": [
+      {
+        "classId": "class061",
+        "classTitle": "算法讲解061【必备】最小生成树",
+        "bvid": "BV1sK4y1F7LH",
+        "startSec": 5575,
+        "chapterTitle": "题目3：水资源分配优化",
+        "codePath": "src/class061/Code03_Water_Leetcode.java"
+      }
+    ],
+    "checking-existence-of-edge-length-limited-paths": [
+      {
+        "classId": "class061",
+        "classTitle": "算法讲解061【必备】最小生成树",
+        "bvid": "BV1sK4y1F7LH",
+        "startSec": 5986,
+        "chapterTitle": "题目4：边长限制的路径是否存在",
+        "codePath": "src/class061/Code04_CheckingExistenceOfEdgeLengthLimit.java"
+      }
+    ],
+    "as-far-from-land-as-possible": [
+      {
+        "classId": "class062",
+        "classTitle": "算法讲解062【必备】宽度优先遍历及其扩展",
+        "bvid": "BV1Dw411w7P5",
+        "startSec": 1566,
+        "chapterTitle": "题目1：地图分析",
+        "codePath": "src/class062/Code01_AsFarFromLandAsPossible.java"
+      }
+    ],
+    "stickers-to-spell-word": [
+      {
+        "classId": "class062",
+        "classTitle": "算法讲解062【必备】宽度优先遍历及其扩展",
+        "bvid": "BV1Dw411w7P5",
+        "startSec": 2843,
+        "chapterTitle": "题目2：贴纸拼词-bfs剪枝设计",
+        "codePath": "src/class062/Code02_StickersToSpellWord.java"
+      }
+    ],
+    "minimum-obstacle-removal-to-reach-corner": [
+      {
+        "classId": "class062",
+        "classTitle": "算法讲解062【必备】宽度优先遍历及其扩展",
+        "bvid": "BV1Dw411w7P5",
+        "startSec": 6274,
+        "chapterTitle": "题目3：需要移除的最少障碍数量",
+        "codePath": "src/class062/Code03_MinimumObstacleRemovalToReachCorner.java"
+      }
+    ],
+    "minimum-cost-to-make-at-least-one-valid-path-in-a-grid": [
+      {
+        "classId": "class062",
+        "classTitle": "算法讲解062【必备】宽度优先遍历及其扩展",
+        "bvid": "BV1Dw411w7P5",
+        "startSec": 6661,
+        "chapterTitle": "题目4：具备有效路径的最小代价",
+        "codePath": "src/class062/Code04_MinimumCostToMakeAtLeastOneValidPath.java"
+      }
+    ],
+    "trapping-rain-water-ii": [
+      {
+        "classId": "class062",
+        "classTitle": "算法讲解062【必备】宽度优先遍历及其扩展",
+        "bvid": "BV1Dw411w7P5",
+        "startSec": 7208,
+        "chapterTitle": "题目5：bfs和堆结合-二维接雨水",
+        "codePath": "src/class062/Code05_TrappingRainWaterII.java"
+      }
+    ],
+    "word-ladder-ii": [
+      {
+        "classId": "class062",
+        "classTitle": "算法讲解062【必备】宽度优先遍历及其扩展",
+        "bvid": "BV1Dw411w7P5",
+        "startSec": 8540,
+        "chapterTitle": "题目6：bfs和dfs结合-单词接龙",
+        "codePath": "src/class062/Code06_WordLadderII.java"
+      }
+    ],
+    "word-ladder": [
+      {
+        "classId": "class063",
+        "classTitle": "算法讲解063【必备】双向广搜",
+        "bvid": "BV11w411y79P",
+        "startSec": 326,
+        "chapterTitle": "题目1：单词接龙",
+        "codePath": "src/class063/Code01_WordLadder.java"
+      }
+    ],
+    "closest-subsequence-sum": [
+      {
+        "classId": "class063",
+        "classTitle": "算法讲解063【必备】双向广搜",
+        "bvid": "BV11w411y79P",
+        "startSec": 3066,
+        "chapterTitle": "题目3：最接近目标值的子序列和",
+        "codePath": "src/class063/Code03_ClosestSubsequenceSum.java"
+      }
+    ],
+    "network-delay-time": [
+      {
+        "classId": "class064",
+        "classTitle": "算法讲解064【必备】Dijkstra算法、分层图最短路",
+        "bvid": "BV1Cm4y1g77W",
+        "startSec": 1240,
+        "chapterTitle": "题目1：dijkstra+普通堆实现",
+        "codePath": "src/class064/Code01_DijkstraLeetcode.java"
+      },
+      {
+        "classId": "class064",
+        "classTitle": "算法讲解064【必备】Dijkstra算法、分层图最短路",
+        "bvid": "BV1Cm4y1g77W",
+        "startSec": 3494,
+        "chapterTitle": "题目1：dijkstra+反向索引堆实现",
+        "codePath": "src/class064/Code01_DijkstraLeetcode.java"
+      }
+    ],
+    "path-with-minimum-effort": [
+      {
+        "classId": "class064",
+        "classTitle": "算法讲解064【必备】Dijkstra算法、分层图最短路",
+        "bvid": "BV1Cm4y1g77W",
+        "startSec": 4389,
+        "chapterTitle": "题目2：最小体力消耗路径",
+        "codePath": "src/class064/Code02_PathWithMinimumEffort.java"
+      }
+    ],
+    "swim-in-rising-water": [
+      {
+        "classId": "class064",
+        "classTitle": "算法讲解064【必备】Dijkstra算法、分层图最短路",
+        "bvid": "BV1Cm4y1g77W",
+        "startSec": 5042,
+        "chapterTitle": "题目3：水位上升的泳池",
+        "codePath": "src/class064/Code03_SwimInRisingWater.java"
+      }
+    ],
+    "shortest-path-to-get-all-keys": [
+      {
+        "classId": "class064",
+        "classTitle": "算法讲解064【必备】Dijkstra算法、分层图最短路",
+        "bvid": "BV1Cm4y1g77W",
+        "startSec": 5574,
+        "chapterTitle": "题目4：获取所有钥匙的最短路径",
+        "codePath": "src/class064/Code04_ShortestPathToGetAllKeys.java"
+      }
+    ],
+    "DFPeFJ": [
+      {
+        "classId": "class064",
+        "classTitle": "算法讲解064【必备】Dijkstra算法、分层图最短路",
+        "bvid": "BV1Cm4y1g77W",
+        "startSec": 7019,
+        "chapterTitle": "题目5：电动车游览城市",
+        "codePath": "src/class064/Code05_VisitCityMinCost.java"
+      }
+    ],
+    "cheapest-flights-within-k-stops": [
+      {
+        "classId": "class065",
+        "classTitle": "算法讲解065【必备】A星、Floyd、Bellman-Ford与SPFA",
+        "bvid": "BV1t94y187zW",
+        "startSec": 4277,
+        "chapterTitle": "Bellman-Ford算法原理和实现",
+        "codePath": "src/class065/Code03_BellmanFord.java"
+      }
+    ],
+    "fibonacci-number": [
+      {
+        "classId": "class066",
+        "classTitle": "算法讲解066【必备】从递归入手一维动态规划",
+        "bvid": "BV1Ww41167Ac",
+        "startSec": 270,
+        "chapterTitle": "1，递归入手dp套路的入门-斐波那契",
+        "codePath": "src/class066/Code01_FibonacciNumber.java"
+      },
+      {
+        "classId": "class098",
+        "classTitle": "算法讲解098【必备】快速幂、矩阵快速幂与两类问题",
+        "bvid": "BV13k4y1D7Dn",
+        "startSec": 2271,
+        "chapterTitle": "2、3、4，详解1维k阶的三道题目",
+        "codePath": "src/class098/Code02_FibonacciNumber.java"
+      }
+    ],
+    "minimum-cost-for-tickets": [
+      {
+        "classId": "class066",
+        "classTitle": "算法讲解066【必备】从递归入手一维动态规划",
+        "bvid": "BV1Ww41167Ac",
+        "startSec": 2031,
+        "chapterTitle": "2，套路实战-最低票价问题",
+        "codePath": "src/class066/Code02_MinimumCostForTickets.java"
+      }
+    ],
+    "decode-ways": [
+      {
+        "classId": "class066",
+        "classTitle": "算法讲解066【必备】从递归入手一维动态规划",
+        "bvid": "BV1Ww41167Ac",
+        "startSec": 4251,
+        "chapterTitle": "3、4，套路实战-解码方法的两道题",
+        "codePath": "src/class066/Code03_DecodeWays.java"
+      }
+    ],
+    "decode-ways-ii": [
+      {
+        "classId": "class066",
+        "classTitle": "算法讲解066【必备】从递归入手一维动态规划",
+        "bvid": "BV1Ww41167Ac",
+        "startSec": 4251,
+        "chapterTitle": "3、4，套路实战-解码方法的两道题",
+        "codePath": "src/class066/Code04_DecodeWaysII.java"
+      }
+    ],
+    "ugly-number-ii": [
+      {
+        "classId": "class066",
+        "classTitle": "算法讲解066【必备】从递归入手一维动态规划",
+        "bvid": "BV1Ww41167Ac",
+        "startSec": 7648,
+        "chapterTitle": "5，分析转移方程-丑数问题",
+        "codePath": "src/class066/Code05_UglyNumberII.java"
+      }
+    ],
+    "longest-valid-parentheses": [
+      {
+        "classId": "class066",
+        "classTitle": "算法讲解066【必备】从递归入手一维动态规划",
+        "bvid": "BV1Ww41167Ac",
+        "startSec": 8667,
+        "chapterTitle": "6，分析转移方程-最长有效括号串",
+        "codePath": "src/class066/Code06_LongestValidParentheses.java"
+      }
+    ],
+    "unique-substrings-in-wraparound-string": [
+      {
+        "classId": "class066",
+        "classTitle": "算法讲解066【必备】从递归入手一维动态规划",
+        "bvid": "BV1Ww41167Ac",
+        "startSec": 10261,
+        "chapterTitle": "7，分析转移方程-环绕字符串",
+        "codePath": "src/class066/Code07_UniqueSubstringsWraparoundString.java"
+      }
+    ],
+    "distinct-subsequences-ii": [
+      {
+        "classId": "class066",
+        "classTitle": "算法讲解066【必备】从递归入手一维动态规划",
+        "bvid": "BV1Ww41167Ac",
+        "startSec": 11520,
+        "chapterTitle": "8，分析转移方程-不同子序列",
+        "codePath": "src/class066/Code08_DistinctSubsequencesII.java"
+      }
+    ],
+    "minimum-path-sum": [
+      {
+        "classId": "class067",
+        "classTitle": "算法讲解067【必备】从递归入手二维动态规划",
+        "bvid": "BV1WQ4y1W7d1",
+        "startSec": 0,
+        "chapterTitle": "递归入手二维动态规划套路详解",
+        "codePath": "src/class067/Code01_MinimumPathSum.java"
+      }
+    ],
+    "word-search": [
+      {
+        "classId": "class067",
+        "classTitle": "算法讲解067【必备】从递归入手二维动态规划",
+        "bvid": "BV1WQ4y1W7d1",
+        "startSec": 2752,
+        "chapterTitle": "带路径的递归不适合改dp",
+        "codePath": "src/class067/Code02_WordSearch.java"
+      }
+    ],
+    "longest-common-subsequence": [
+      {
+        "classId": "class067",
+        "classTitle": "算法讲解067【必备】从递归入手二维动态规划",
+        "bvid": "BV1WQ4y1W7d1",
+        "startSec": 3757,
+        "chapterTitle": "套路实战：最长公共子序列",
+        "codePath": "src/class067/Code03_LongestCommonSubsequence.java"
+      }
+    ],
+    "longest-palindromic-subsequence": [
+      {
+        "classId": "class067",
+        "classTitle": "算法讲解067【必备】从递归入手二维动态规划",
+        "bvid": "BV1WQ4y1W7d1",
+        "startSec": 6379,
+        "chapterTitle": "套路实战：最长回文子序列",
+        "codePath": "src/class067/Code04_LongestPalindromicSubsequence.java"
+      }
+    ],
+    "longest-increasing-path-in-a-matrix": [
+      {
+        "classId": "class067",
+        "classTitle": "算法讲解067【必备】从递归入手二维动态规划",
+        "bvid": "BV1WQ4y1W7d1",
+        "startSec": 10079,
+        "chapterTitle": "套路实战：矩阵中的最长递增路径",
+        "codePath": "src/class067/Code06_LongestIncreasingPath.java"
+      }
+    ],
+    "distinct-subsequences": [
+      {
+        "classId": "class068",
+        "classTitle": "算法讲解068【必备】见识更多二维动态规划题目",
+        "bvid": "BV1cg4y1o719",
+        "startSec": 0,
+        "chapterTitle": "题目1：不同的子序列",
+        "codePath": "src/class068/Code01_DistinctSubsequences.java"
+      }
+    ],
+    "edit-distance": [
+      {
+        "classId": "class068",
+        "classTitle": "算法讲解068【必备】见识更多二维动态规划题目",
+        "bvid": "BV1cg4y1o719",
+        "startSec": 1333,
+        "chapterTitle": "题目2：编辑距离",
+        "codePath": "src/class068/Code02_EditDistance.java"
+      }
+    ],
+    "interleaving-string": [
+      {
+        "classId": "class068",
+        "classTitle": "算法讲解068【必备】见识更多二维动态规划题目",
+        "bvid": "BV1cg4y1o719",
+        "startSec": 2923,
+        "chapterTitle": "题目3：交错字符串",
+        "codePath": "src/class068/Code03_InterleavingString.java"
+      }
+    ],
+    "ones-and-zeroes": [
+      {
+        "classId": "class069",
+        "classTitle": "算法讲解069【必备】从递归入手三维动态规划",
+        "bvid": "BV1gM41197rM",
+        "startSec": 131,
+        "chapterTitle": "题目1：一和零，多维费用背包",
+        "codePath": "src/class069/Code01_OnesAndZeroes.java"
+      }
+    ],
+    "profitable-schemes": [
+      {
+        "classId": "class069",
+        "classTitle": "算法讲解069【必备】从递归入手三维动态规划",
+        "bvid": "BV1gM41197rM",
+        "startSec": 1746,
+        "chapterTitle": "题目2：盈利计划，多维费用背包",
+        "codePath": "src/class069/Code02_ProfitableSchemes.java"
+      }
+    ],
+    "knight-probability-in-chessboard": [
+      {
+        "classId": "class069",
+        "classTitle": "算法讲解069【必备】从递归入手三维动态规划",
+        "bvid": "BV1gM41197rM",
+        "startSec": 2827,
+        "chapterTitle": "题目3：骑士在棋盘上的概率",
+        "codePath": "src/class069/Code03_KnightProbabilityInChessboard.java"
+      }
+    ],
+    "paths-in-matrix-whose-sum-is-divisible-by-k": [
+      {
+        "classId": "class069",
+        "classTitle": "算法讲解069【必备】从递归入手三维动态规划",
+        "bvid": "BV1gM41197rM",
+        "startSec": 3327,
+        "chapterTitle": "题目4：路径和能被k整除的路径数量",
+        "codePath": "src/class069/Code04_PathsDivisibleByK.java"
+      }
+    ],
+    "scramble-string": [
+      {
+        "classId": "class069",
+        "classTitle": "算法讲解069【必备】从递归入手三维动态规划",
+        "bvid": "BV1gM41197rM",
+        "startSec": 4807,
+        "chapterTitle": "题目5：扰乱字符串",
+        "codePath": "src/class069/Code05_ScrambleString.java"
+      }
+    ],
+    "maximum-subarray": [
+      {
+        "classId": "class070",
+        "classTitle": "算法讲解070【必备】子数组最大累加和问题与扩展-上",
+        "bvid": "BV1pw411M7Du",
+        "startSec": 78,
+        "chapterTitle": "1，子数组最大累加和与附加问题",
+        "codePath": "src/class070/Code01_MaximumSubarray.java"
+      }
+    ],
+    "house-robber": [
+      {
+        "classId": "class070",
+        "classTitle": "算法讲解070【必备】子数组最大累加和问题与扩展-上",
+        "bvid": "BV1pw411M7Du",
+        "startSec": 1687,
+        "chapterTitle": "2，不选相邻元素的最大累加和",
+        "codePath": "src/class070/Code02_HouseRobber.java"
+      }
+    ],
+    "maximum-sum-circular-subarray": [
+      {
+        "classId": "class070",
+        "classTitle": "算法讲解070【必备】子数组最大累加和问题与扩展-上",
+        "bvid": "BV1pw411M7Du",
+        "startSec": 2321,
+        "chapterTitle": "3，环形数组的子数组最大累加和",
+        "codePath": "src/class070/Code03_MaximumSumCircularSubarray.java"
+      }
+    ],
+    "house-robber-ii": [
+      {
+        "classId": "class070",
+        "classTitle": "算法讲解070【必备】子数组最大累加和问题与扩展-上",
+        "bvid": "BV1pw411M7Du",
+        "startSec": 2960,
+        "chapterTitle": "4，环形数组不相邻元素最大累加和",
+        "codePath": "src/class070/Code04_HouseRobberII.java"
+      }
+    ],
+    "house-robber-iv": [
+      {
+        "classId": "class070",
+        "classTitle": "算法讲解070【必备】子数组最大累加和问题与扩展-上",
+        "bvid": "BV1pw411M7Du",
+        "startSec": 3265,
+        "chapterTitle": "5，打家劫舍IV",
+        "codePath": "src/class070/Code05_HouseRobberIV.java"
+      }
+    ],
+    "max-submatrix-lcci": [
+      {
+        "classId": "class070",
+        "classTitle": "算法讲解070【必备】子数组最大累加和问题与扩展-上",
+        "bvid": "BV1pw411M7Du",
+        "startSec": 4418,
+        "chapterTitle": "6，子矩阵最大累加和问题",
+        "codePath": "src/class070/Code06_MaximumSubmatrix.java"
+      }
+    ],
+    "maximum-product-subarray": [
+      {
+        "classId": "class071",
+        "classTitle": "算法讲解071【必备】子数组最大累加和问题与扩展-下",
+        "bvid": "BV1qu4y187Xn",
+        "startSec": 105,
+        "chapterTitle": "1：子数组最大累乘积",
+        "codePath": "src/class071/Code01_MaximumProductSubarray.java"
+      }
+    ],
+    "maximum-sum-of-3-non-overlapping-subarrays": [
+      {
+        "classId": "class071",
+        "classTitle": "算法讲解071【必备】子数组最大累加和问题与扩展-下",
+        "bvid": "BV1qu4y187Xn",
+        "startSec": 2910,
+        "chapterTitle": "4，三个无重叠子数组的最大和",
+        "codePath": "src/class071/Code04_MaximumSum3UnoverlappingSubarrays.java"
+      }
+    ],
+    "longest-increasing-subsequence": [
+      {
+        "classId": "class072",
+        "classTitle": "算法讲解072【必备】最长递增子序列问题与扩展",
+        "bvid": "BV1ne411D7CQ",
+        "startSec": 122,
+        "chapterTitle": "题目1：最长递增子序列",
+        "codePath": "src/class072/Code01_LongestIncreasingSubsequence.java"
+      }
+    ],
+    "russian-doll-envelopes": [
+      {
+        "classId": "class072",
+        "classTitle": "算法讲解072【必备】最长递增子序列问题与扩展",
+        "bvid": "BV1ne411D7CQ",
+        "startSec": 2210,
+        "chapterTitle": "题目2：俄罗斯套娃信封问题",
+        "codePath": "src/class072/Code02_RussianDollEnvelopes.java"
+      }
+    ],
+    "minimum-operations-to-make-the-array-k-increasing": [
+      {
+        "classId": "class072",
+        "classTitle": "算法讲解072【必备】最长递增子序列问题与扩展",
+        "bvid": "BV1ne411D7CQ",
+        "startSec": 3042,
+        "chapterTitle": "题目3：使数组K递增的最少操作次数",
+        "codePath": "src/class072/Code03_MinimumOperationsToMakeArraykIncreasing.java"
+      }
+    ],
+    "maximum-length-of-pair-chain": [
+      {
+        "classId": "class072",
+        "classTitle": "算法讲解072【必备】最长递增子序列问题与扩展",
+        "bvid": "BV1ne411D7CQ",
+        "startSec": 3448,
+        "chapterTitle": "题目4：最长数对链",
+        "codePath": "src/class072/Code04_MaximumLengthOfPairChain.java"
+      }
+    ],
+    "tJau2o": [
+      {
+        "classId": "class073",
+        "classTitle": "算法讲解073【必备】背包dp-01背包、有依赖的背包",
+        "bvid": "BV1NN41137jF",
+        "startSec": 1341,
+        "chapterTitle": "题目2：特殊规则的购物",
+        "codePath": "src/class073/Code02_BuyGoodsHaveDiscount.java"
+      }
+    ],
+    "target-sum": [
+      {
+        "classId": "class073",
+        "classTitle": "算法讲解073【必备】背包dp-01背包、有依赖的背包",
+        "bvid": "BV1NN41137jF",
+        "startSec": 2134,
+        "chapterTitle": "题目3：目标和问题",
+        "codePath": "src/class073/Code03_TargetSum.java"
+      }
+    ],
+    "last-stone-weight-ii": [
+      {
+        "classId": "class073",
+        "classTitle": "算法讲解073【必备】背包dp-01背包、有依赖的背包",
+        "bvid": "BV1NN41137jF",
+        "startSec": 4483,
+        "chapterTitle": "题目4：最后一块石头的重量",
+        "codePath": "src/class073/Code04_LastStoneWeightII.java"
+      }
+    ],
+    "find-the-k-sum-of-an-array": [
+      {
+        "classId": "class073",
+        "classTitle": "算法讲解073【必备】背包dp-01背包、有依赖的背包",
+        "bvid": "BV1NN41137jF",
+        "startSec": 7196,
+        "chapterTitle": "题目6：前k小子序列和，不能用背包",
+        "codePath": "src/class073/Code07_FindKthSum.java"
+      }
+    ],
+    "maximum-value-of-k-coins-from-piles": [
+      {
+        "classId": "class074",
+        "classTitle": "算法讲解074【必备】背包dp-分组背包、完全背包",
+        "bvid": "BV1UM411f7YL",
+        "startSec": 1529,
+        "chapterTitle": "题目2：栈中取k个硬币的最大价值和",
+        "codePath": "src/class074/Code02_MaximumValueOfKcoinsFromPiles.java"
+      }
+    ],
+    "regular-expression-matching": [
+      {
+        "classId": "class074",
+        "classTitle": "算法讲解074【必备】背包dp-分组背包、完全背包",
+        "bvid": "BV1UM411f7YL",
+        "startSec": 3174,
+        "chapterTitle": "题目4、5：正则表达式匹配",
+        "codePath": "src/class074/Code04_RegularExpressionMatching.java"
+      }
+    ],
+    "wildcard-matching": [
+      {
+        "classId": "class074",
+        "classTitle": "算法讲解074【必备】背包dp-分组背包、完全背包",
+        "bvid": "BV1UM411f7YL",
+        "startSec": 3174,
+        "chapterTitle": "题目4、5：正则表达式匹配",
+        "codePath": "src/class074/Code05_WildcardMatching.java"
+      }
+    ],
+    "minimum-insertion-steps-to-make-a-string-palindrome": [
+      {
+        "classId": "class076",
+        "classTitle": "算法讲解076【必备】区间dp-上",
+        "bvid": "BV1NQ4y1b7Uo",
+        "startSec": 151,
+        "chapterTitle": "题目1：成为回文串的最少插入次数",
+        "codePath": "src/class076/Code01_MinimumInsertionToPalindrome.java"
+      }
+    ],
+    "predict-the-winner": [
+      {
+        "classId": "class076",
+        "classTitle": "算法讲解076【必备】区间dp-上",
+        "bvid": "BV1NQ4y1b7Uo",
+        "startSec": 1395,
+        "chapterTitle": "题目2：预测赢家",
+        "codePath": "src/class076/Code02_PredictTheWinner.java"
+      }
+    ],
+    "minimum-score-triangulation-of-polygon": [
+      {
+        "classId": "class076",
+        "classTitle": "算法讲解076【必备】区间dp-上",
+        "bvid": "BV1NQ4y1b7Uo",
+        "startSec": 2530,
+        "chapterTitle": "题目3：三角剖分的最低得分",
+        "codePath": "src/class076/Code03_MinimumScoreTriangulationOfPolygon.java"
+      }
+    ],
+    "minimum-cost-to-cut-a-stick": [
+      {
+        "classId": "class076",
+        "classTitle": "算法讲解076【必备】区间dp-上",
+        "bvid": "BV1NQ4y1b7Uo",
+        "startSec": 3406,
+        "chapterTitle": "题目4：切棍子的最小成本",
+        "codePath": "src/class076/Code04_MinimumCostToCutAStick.java"
+      }
+    ],
+    "burst-balloons": [
+      {
+        "classId": "class076",
+        "classTitle": "算法讲解076【必备】区间dp-上",
+        "bvid": "BV1NQ4y1b7Uo",
+        "startSec": 4709,
+        "chapterTitle": "题目5：打气球的最大得分",
+        "codePath": "src/class076/Code05_BurstBalloons.java"
+      }
+    ],
+    "boolean-evaluation-lcci": [
+      {
+        "classId": "class076",
+        "classTitle": "算法讲解076【必备】区间dp-上",
+        "bvid": "BV1NQ4y1b7Uo",
+        "startSec": 6102,
+        "chapterTitle": "题目6：布尔表达式得到结果方法数",
+        "codePath": "src/class076/Code06_BooleanEvaluation.java"
+      }
+    ],
+    "strange-printer": [
+      {
+        "classId": "class077",
+        "classTitle": "算法讲解077【必备】区间dp-下",
+        "bvid": "BV1du4y1L7gy",
+        "startSec": 959,
+        "chapterTitle": "题目2：涂色&奇怪打印机",
+        "codePath": "src/class077/Code02_Coloring.java"
+      }
+    ],
+    "remove-boxes": [
+      {
+        "classId": "class077",
+        "classTitle": "算法讲解077【必备】区间dp-下",
+        "bvid": "BV1du4y1L7gy",
+        "startSec": 3376,
+        "chapterTitle": "题目4：移除盒子",
+        "codePath": "src/class077/Code04_RemoveBoxes.java"
+      }
+    ],
+    "minimum-cost-to-merge-stones": [
+      {
+        "classId": "class077",
+        "classTitle": "算法讲解077【必备】区间dp-下",
+        "bvid": "BV1du4y1L7gy",
+        "startSec": 4822,
+        "chapterTitle": "题目5：合并石头的最低成本",
+        "codePath": "src/class077/Code05_MinimumCostToMergeStones.java"
+      }
+    ],
+    "count-different-palindromic-subsequences": [
+      {
+        "classId": "class077",
+        "classTitle": "算法讲解077【必备】区间dp-下",
+        "bvid": "BV1du4y1L7gy",
+        "startSec": 6549,
+        "chapterTitle": "题目6：统计不同回文子序列",
+        "codePath": "src/class077/Code06_CountDifferentPalindromicSubsequences.java"
+      }
+    ],
+    "largest-bst-subtree": [
+      {
+        "classId": "class078",
+        "classTitle": "算法讲解078【必备】树型dp-上",
+        "bvid": "BV1194y1J7ud",
+        "startSec": 682,
+        "chapterTitle": "题目1：最大BST子树",
+        "codePath": "src/class078/Code01_LargestBstSubtree.java"
+      }
+    ],
+    "maximum-sum-bst-in-binary-tree": [
+      {
+        "classId": "class078",
+        "classTitle": "算法讲解078【必备】树型dp-上",
+        "bvid": "BV1194y1J7ud",
+        "startSec": 2337,
+        "chapterTitle": "题目2：BST子树最大键值",
+        "codePath": "src/class078/Code02_MaximumSumBst.java"
+      }
+    ],
+    "diameter-of-binary-tree": [
+      {
+        "classId": "class078",
+        "classTitle": "算法讲解078【必备】树型dp-上",
+        "bvid": "BV1194y1J7ud",
+        "startSec": 3163,
+        "chapterTitle": "题目3：二叉树的直径",
+        "codePath": "src/class078/Code03_DiameterOfBinaryTree.java"
+      }
+    ],
+    "distribute-coins-in-binary-tree": [
+      {
+        "classId": "class078",
+        "classTitle": "算法讲解078【必备】树型dp-上",
+        "bvid": "BV1194y1J7ud",
+        "startSec": 3785,
+        "chapterTitle": "题目4：二叉树中分配硬币",
+        "codePath": "src/class078/Code04_DistributeCoins.java"
+      }
+    ],
+    "binary-tree-cameras": [
+      {
+        "classId": "class078",
+        "classTitle": "算法讲解078【必备】树型dp-上",
+        "bvid": "BV1194y1J7ud",
+        "startSec": 5171,
+        "chapterTitle": "题目6：监控二叉树",
+        "codePath": "src/class078/Code06_BinaryTreeCameras.java"
+      }
+    ],
+    "path-sum-iii": [
+      {
+        "classId": "class078",
+        "classTitle": "算法讲解078【必备】树型dp-上",
+        "bvid": "BV1194y1J7ud",
+        "startSec": 6672,
+        "chapterTitle": "题目7：路径总和",
+        "codePath": "src/class078/Code07_PathSumIII.java"
+      }
+    ],
+    "minimum-fuel-cost-to-report-to-the-capital": [
+      {
+        "classId": "class079",
+        "classTitle": "算法讲解079【必备】树型dp-下",
+        "bvid": "BV1ae411f7AC",
+        "startSec": 0,
+        "chapterTitle": "1，到达首都的最少油耗",
+        "codePath": "src/class079/Code01_MinimumFuelCost.java"
+      }
+    ],
+    "longest-path-with-different-adjacent-characters": [
+      {
+        "classId": "class079",
+        "classTitle": "算法讲解079【必备】树型dp-下",
+        "bvid": "BV1ae411f7AC",
+        "startSec": 1088,
+        "chapterTitle": "2，相邻不同的最长路径",
+        "codePath": "src/class079/Code02_LongestPathWithDifferentAdjacent.java"
+      }
+    ],
+    "height-of-binary-tree-after-subtree-removal-queries": [
+      {
+        "classId": "class079",
+        "classTitle": "算法讲解079【必备】树型dp-下",
+        "bvid": "BV1ae411f7AC",
+        "startSec": 2737,
+        "chapterTitle": "3，移除子树后的高度，dfn序应用",
+        "codePath": "src/class079/Code03_HeightRemovalQueries.java"
+      }
+    ],
+    "minimum-score-after-removals-on-a-tree": [
+      {
+        "classId": "class079",
+        "classTitle": "算法讲解079【必备】树型dp-下",
+        "bvid": "BV1ae411f7AC",
+        "startSec": 3766,
+        "chapterTitle": "4，树上删边最小分数，dfn序应用",
+        "codePath": "src/class079/Code04_MinimumScoreAfterRemovals.java"
+      }
+    ],
+    "can-i-win": [
+      {
+        "classId": "class080",
+        "classTitle": "算法讲解080【必备】状压dp-上",
+        "bvid": "BV15a4y1o7NA",
+        "startSec": 739,
+        "chapterTitle": "题目1：我能赢吗",
+        "codePath": "src/class080/Code01_CanIWin.java"
+      }
+    ],
+    "matchsticks-to-square": [
+      {
+        "classId": "class080",
+        "classTitle": "算法讲解080【必备】状压dp-上",
+        "bvid": "BV15a4y1o7NA",
+        "startSec": 2371,
+        "chapterTitle": "题目2：火柴拼正方形",
+        "codePath": "src/class080/Code02_MatchsticksToSquare.java"
+      }
+    ],
+    "partition-to-k-equal-sum-subsets": [
+      {
+        "classId": "class080",
+        "classTitle": "算法讲解080【必备】状压dp-上",
+        "bvid": "BV15a4y1o7NA",
+        "startSec": 3630,
+        "chapterTitle": "题目3：划分为k个相等的子集",
+        "codePath": "src/class080/Code03_PartitionToKEqualSumSubsets.java"
+      },
+      {
+        "classId": "class080",
+        "classTitle": "算法讲解080【必备】状压dp-上",
+        "bvid": "BV15a4y1o7NA",
+        "startSec": 3763,
+        "chapterTitle": "题目3用回溯+剪枝的方法",
+        "codePath": "src/class080/Code03_PartitionToKEqualSumSubsets.java"
+      }
+    ],
+    "number-of-ways-to-wear-different-hats-to-each-other": [
+      {
+        "classId": "class081",
+        "classTitle": "算法讲解081【必备】状压dp-下",
+        "bvid": "BV1Tu4y1g7GU",
+        "startSec": 123,
+        "chapterTitle": "题目1：戴不同帽子的方案数",
+        "codePath": "src/class081/Code01_NumberOfWaysWearDifferentHats.java"
+      }
+    ],
+    "optimal-account-balancing": [
+      {
+        "classId": "class081",
+        "classTitle": "算法讲解081【必备】状压dp-下",
+        "bvid": "BV1Tu4y1g7GU",
+        "startSec": 1860,
+        "chapterTitle": "题目2：最优账单平衡",
+        "codePath": "src/class081/Code02_OptimalAccountBalancing.java"
+      }
+    ],
+    "the-number-of-good-subsets": [
+      {
+        "classId": "class081",
+        "classTitle": "算法讲解081【必备】状压dp-下",
+        "bvid": "BV1Tu4y1g7GU",
+        "startSec": 3352,
+        "chapterTitle": "题目3：好子集的数目",
+        "codePath": "src/class081/Code03_TheNumberOfGoodSubsets.java"
+      }
+    ],
+    "distribute-repeating-integers": [
+      {
+        "classId": "class081",
+        "classTitle": "算法讲解081【必备】状压dp-下",
+        "bvid": "BV1Tu4y1g7GU",
+        "startSec": 6300,
+        "chapterTitle": "题目4：分配重复整数",
+        "codePath": "src/class081/Code04_DistributeRepeatingIntegers.java"
+      }
+    ],
+    "best-time-to-buy-and-sell-stock": [
+      {
+        "classId": "class082",
+        "classTitle": "算法讲解082【必备】动态规划中用观察优化枚举的技巧-上",
+        "bvid": "BV1PN411j7aG",
+        "startSec": 768,
+        "chapterTitle": "股票问题1",
+        "codePath": "src/class082/Code01_Stock1.java"
+      }
+    ],
+    "best-time-to-buy-and-sell-stock-ii": [
+      {
+        "classId": "class082",
+        "classTitle": "算法讲解082【必备】动态规划中用观察优化枚举的技巧-上",
+        "bvid": "BV1PN411j7aG",
+        "startSec": 1235,
+        "chapterTitle": "股票问题2",
+        "codePath": "src/class082/Code02_Stock2.java"
+      }
+    ],
+    "best-time-to-buy-and-sell-stock-iii": [
+      {
+        "classId": "class082",
+        "classTitle": "算法讲解082【必备】动态规划中用观察优化枚举的技巧-上",
+        "bvid": "BV1PN411j7aG",
+        "startSec": 1614,
+        "chapterTitle": "股票问题3",
+        "codePath": "src/class082/Code03_Stock3.java"
+      }
+    ],
+    "best-time-to-buy-and-sell-stock-iv": [
+      {
+        "classId": "class082",
+        "classTitle": "算法讲解082【必备】动态规划中用观察优化枚举的技巧-上",
+        "bvid": "BV1PN411j7aG",
+        "startSec": 3011,
+        "chapterTitle": "股票问题4-优化枚举",
+        "codePath": "src/class082/Code04_Stock4.java"
+      }
+    ],
+    "best-time-to-buy-and-sell-stock-with-transaction-fee": [
+      {
+        "classId": "class082",
+        "classTitle": "算法讲解082【必备】动态规划中用观察优化枚举的技巧-上",
+        "bvid": "BV1PN411j7aG",
+        "startSec": 4307,
+        "chapterTitle": "股票问题5",
+        "codePath": "src/class082/Code05_Stack5.java"
+      }
+    ],
+    "best-time-to-buy-and-sell-stock-with-cooldown": [
+      {
+        "classId": "class082",
+        "classTitle": "算法讲解082【必备】动态规划中用观察优化枚举的技巧-上",
+        "bvid": "BV1PN411j7aG",
+        "startSec": 4901,
+        "chapterTitle": "股票问题6",
+        "codePath": "src/class082/Code06_Stack6.java"
+      }
+    ],
+    "valid-permutations-for-di-sequence": [
+      {
+        "classId": "class082",
+        "classTitle": "算法讲解082【必备】动态规划中用观察优化枚举的技巧-上",
+        "bvid": "BV1PN411j7aG",
+        "startSec": 5680,
+        "chapterTitle": "7，DI序列的有效排列-优化枚举",
+        "codePath": "src/class082/Code07_DiSequence.java"
+      }
+    ],
+    "maximum-profit-in-job-scheduling": [
+      {
+        "classId": "class083",
+        "classTitle": "算法讲解083【必备】动态规划中用观察优化枚举的技巧-下",
+        "bvid": "BV1pN41157uX",
+        "startSec": 119,
+        "chapterTitle": "题目1：规划兼职工作",
+        "codePath": "src/class083/Code01_MaximumProfitInJobScheduling.java"
+      }
+    ],
+    "k-inverse-pairs-array": [
+      {
+        "classId": "class083",
+        "classTitle": "算法讲解083【必备】动态规划中用观察优化枚举的技巧-下",
+        "bvid": "BV1pN41157uX",
+        "startSec": 769,
+        "chapterTitle": "题目2：k个逆序对数组",
+        "codePath": "src/class083/Code02_KInversePairsArray.java"
+      }
+    ],
+    "freedom-trail": [
+      {
+        "classId": "class083",
+        "classTitle": "算法讲解083【必备】动态规划中用观察优化枚举的技巧-下",
+        "bvid": "BV1pN41157uX",
+        "startSec": 2390,
+        "chapterTitle": "题目3：自由之路",
+        "codePath": "src/class083/Code03_FreedomTrail.java"
+      }
+    ],
+    "count-numbers-with-unique-digits": [
+      {
+        "classId": "class084",
+        "classTitle": "算法讲解084【必备】数位dp-上",
+        "bvid": "BV1cC4y1Q7r3",
+        "startSec": 203,
+        "chapterTitle": "题目1：统计每位都不同的数字个数",
+        "codePath": "src/class084/Code01_CountNumbersWithUniqueDigits.java"
+      }
+    ],
+    "numbers-at-most-n-given-digit-set": [
+      {
+        "classId": "class084",
+        "classTitle": "算法讲解084【必备】数位dp-上",
+        "bvid": "BV1cC4y1Q7r3",
+        "startSec": 434,
+        "chapterTitle": "题目2：最大为n的数字组合",
+        "codePath": "src/class084/Code02_NumbersAtMostGivenDigitSet.java"
+      }
+    ],
+    "count-of-integers": [
+      {
+        "classId": "class084",
+        "classTitle": "算法讲解084【必备】数位dp-上",
+        "bvid": "BV1cC4y1Q7r3",
+        "startSec": 2751,
+        "chapterTitle": "题目3：统计好整数的个数",
+        "codePath": "src/class084/Code03_CountOfIntegers.java"
+      }
+    ],
+    "count-special-integers": [
+      {
+        "classId": "class084",
+        "classTitle": "算法讲解084【必备】数位dp-上",
+        "bvid": "BV1cC4y1Q7r3",
+        "startSec": 3849,
+        "chapterTitle": "题目4：完全没有重复的数字个数",
+        "codePath": "src/class084/Code04_CountSpecialIntegers.java"
+      }
+    ],
+    "numbers-with-repeated-digits": [
+      {
+        "classId": "class084",
+        "classTitle": "算法讲解084【必备】数位dp-上",
+        "bvid": "BV1cC4y1Q7r3",
+        "startSec": 3849,
+        "chapterTitle": "题目4：完全没有重复的数字个数",
+        "codePath": "src/class084/Code04_NumbersWithRepeatedDigits.java"
+      }
+    ],
+    "non-negative-integers-without-consecutive-ones": [
+      {
+        "classId": "class085",
+        "classTitle": "算法讲解085【必备】数位dp-下",
+        "bvid": "BV1uC4y1Q72c",
+        "startSec": 3507,
+        "chapterTitle": "题目3：二进制没有连续1的数字个数",
+        "codePath": "src/class085/Code03_IntegersWithoutConsecutiveOnes.java"
+      }
+    ],
+    "digit-count-in-range": [
+      {
+        "classId": "class085",
+        "classTitle": "算法讲解085【必备】数位dp-下",
+        "bvid": "BV1uC4y1Q72c",
+        "startSec": 4552,
+        "chapterTitle": "题目4：范围内位上计数",
+        "codePath": "src/class085/Code04_DigitCount1.java"
+      }
+    ],
+    "number-of-digit-one": [
+      {
+        "classId": "class085",
+        "classTitle": "算法讲解085【必备】数位dp-下",
+        "bvid": "BV1uC4y1Q72c",
+        "startSec": 4552,
+        "chapterTitle": "题目4：范围内位上计数",
+        "codePath": "src/class085/Code04_DigitCount3.java"
+      }
+    ],
+    "smallest-sufficient-team": [
+      {
+        "classId": "class086",
+        "classTitle": "算法讲解086【必备】动态规划中得到具体决策方案的技巧",
+        "bvid": "BV1L94y1w72w",
+        "startSec": 1402,
+        "chapterTitle": "题目2：最小的必要团队",
+        "codePath": "src/class086/Code02_SmallestSufficientTeam.java"
+      }
+    ],
+    "make-array-strictly-increasing": [
+      {
+        "classId": "class087",
+        "classTitle": "算法讲解087【必备】动态规划中根据数据量猜解法的技巧",
+        "bvid": "BV1ba4y1673e",
+        "startSec": 3549,
+        "chapterTitle": "题目4：使数组递增的最小操作数",
+        "codePath": "src/class087/Code04_MakeArrayStrictlyIncreasing.java"
+      }
+    ],
+    "largest-number": [
+      {
+        "classId": "class089",
+        "classTitle": "算法讲解089【必备】贪心经典题目专题1",
+        "bvid": "BV1be41167yw",
+        "startSec": 348,
+        "chapterTitle": "1，字典序最小的排列，贪心别证明",
+        "codePath": "src/class089/Code01_LargestNumber.java"
+      }
+    ],
+    "two-city-scheduling": [
+      {
+        "classId": "class089",
+        "classTitle": "算法讲解089【必备】贪心经典题目专题1",
+        "bvid": "BV1be41167yw",
+        "startSec": 2485,
+        "chapterTitle": "2，两地调度",
+        "codePath": "src/class089/Code02_TwoCityScheduling.java"
+      }
+    ],
+    "minimum-number-of-days-to-eat-n-oranges": [
+      {
+        "classId": "class089",
+        "classTitle": "算法讲解089【必备】贪心经典题目专题1",
+        "bvid": "BV1be41167yw",
+        "startSec": 2837,
+        "chapterTitle": "3，吃掉n个橘子的最少天数",
+        "codePath": "src/class089/Code03_MinimumNumberEatOranges.java"
+      }
+    ],
+    "course-schedule-iii": [
+      {
+        "classId": "class089",
+        "classTitle": "算法讲解089【必备】贪心经典题目专题1",
+        "bvid": "BV1be41167yw",
+        "startSec": 3678,
+        "chapterTitle": "5，课程表问题",
+        "codePath": "src/class089/Code05_CourseScheduleIII.java"
+      }
+    ],
+    "minimum-cost-to-connect-sticks": [
+      {
+        "classId": "class089",
+        "classTitle": "算法讲解089【必备】贪心经典题目专题1",
+        "bvid": "BV1be41167yw",
+        "startSec": 4350,
+        "chapterTitle": "6，连接的最低费用，哈夫曼编码",
+        "codePath": "src/class089/Code06_MinimumCostToConnectSticks1.java"
+      }
+    ],
+    "jian-sheng-zi-ii-lcof": [
+      {
+        "classId": "class090",
+        "classTitle": "算法讲解090【必备】贪心经典题目专题2",
+        "bvid": "BV1Rp4y1973N",
+        "startSec": 519,
+        "chapterTitle": "题目1：砍竹子问题",
+        "codePath": "src/class090/Code01_CuttingBamboo.java"
+      }
+    ],
+    "non-overlapping-intervals": [
+      {
+        "classId": "class090",
+        "classTitle": "算法讲解090【必备】贪心经典题目专题2",
+        "bvid": "BV1Rp4y1973N",
+        "startSec": 1736,
+        "chapterTitle": "题目3：独占时间段最大会议数量",
+        "codePath": "src/class090/Code03_MeetingMonopoly1.java"
+      }
+    ],
+    "maximum-number-of-events-that-can-be-attended": [
+      {
+        "classId": "class090",
+        "classTitle": "算法讲解090【必备】贪心经典题目专题2",
+        "bvid": "BV1Rp4y1973N",
+        "startSec": 2205,
+        "chapterTitle": "题目4：只占一天最大会议数量",
+        "codePath": "src/class090/Code04_MeetingOneDay.java"
+      }
+    ],
+    "ipo": [
+      {
+        "classId": "class090",
+        "classTitle": "算法讲解090【必备】贪心经典题目专题2",
+        "bvid": "BV1Rp4y1973N",
+        "startSec": 2799,
+        "chapterTitle": "题目5：IPO问题",
+        "codePath": "src/class090/Code05_IPO.java"
+      }
+    ],
+    "shortest-unsorted-continuous-subarray": [
+      {
+        "classId": "class091",
+        "classTitle": "算法讲解091【必备】贪心经典题目专题3",
+        "bvid": "BV1ST4y1s7XT",
+        "startSec": 0,
+        "chapterTitle": "1，无序子数组的最短长度",
+        "codePath": "src/class091/Code01_ShortestUnsortedContinuousSubarray.java"
+      }
+    ],
+    "smallest-range-covering-elements-from-k-lists": [
+      {
+        "classId": "class091",
+        "classTitle": "算法讲解091【必备】贪心经典题目专题3",
+        "bvid": "BV1ST4y1s7XT",
+        "startSec": 589,
+        "chapterTitle": "2，列表数字都占的最小区间",
+        "codePath": "src/class091/Code02_SmallestRange.java"
+      }
+    ],
+    "minimum-initial-energy-to-finish-tasks": [
+      {
+        "classId": "class091",
+        "classTitle": "算法讲解091【必备】贪心经典题目专题3",
+        "bvid": "BV1ST4y1s7XT",
+        "startSec": 3314,
+        "chapterTitle": "5，执行完所有任务的最少初始电量",
+        "codePath": "src/class091/Code05_MinimalBatteryPower.java"
+      }
+    ],
+    "minimize-deviation-in-array": [
+      {
+        "classId": "class092",
+        "classTitle": "算法讲解092【必备】贪心经典题目专题4",
+        "bvid": "BV1MG411z7Yz",
+        "startSec": 0,
+        "chapterTitle": "题目1：数组的最小偏移量",
+        "codePath": "src/class092/Code01_MinimizeDeviation.java"
+      }
+    ],
+    "rabbits-in-forest": [
+      {
+        "classId": "class092",
+        "classTitle": "算法讲解092【必备】贪心经典题目专题4",
+        "bvid": "BV1MG411z7Yz",
+        "startSec": 540,
+        "chapterTitle": "题目2：森林中的兔子",
+        "codePath": "src/class092/Code02_RabbitsInForest.java"
+      }
+    ],
+    "minimum-number-of-operations-to-make-arrays-similar": [
+      {
+        "classId": "class092",
+        "classTitle": "算法讲解092【必备】贪心经典题目专题4",
+        "bvid": "BV1MG411z7Yz",
+        "startSec": 1588,
+        "chapterTitle": "题目3：使数组相似的最少操作次数",
+        "codePath": "src/class092/Code03_MinimumOperationsMakeSimilar.java"
+      }
+    ],
+    "divide-array-into-increasing-sequences": [
+      {
+        "classId": "class092",
+        "classTitle": "算法讲解092【必备】贪心经典题目专题4",
+        "bvid": "BV1MG411z7Yz",
+        "startSec": 3087,
+        "chapterTitle": "题目5：将数组分成几个递增序列",
+        "codePath": "src/class092/Code05_DivideArrayIncreasingSequences.java"
+      }
+    ],
+    "minimum-number-of-refueling-stops": [
+      {
+        "classId": "class092",
+        "classTitle": "算法讲解092【必备】贪心经典题目专题4",
+        "bvid": "BV1MG411z7Yz",
+        "startSec": 3597,
+        "chapterTitle": "题目6：最少加油次数",
+        "codePath": "src/class092/Code06_MinimumNumberRefuelingStops.java"
+      }
+    ],
+    "jump-game-ii": [
+      {
+        "classId": "class093",
+        "classTitle": "算法讲解093【必备】贪心经典题目专题5",
+        "bvid": "BV16Q4y1L7s9",
+        "startSec": 0,
+        "chapterTitle": "题目1：跳跃游戏",
+        "codePath": "src/class093/Code01_JumpGameII.java"
+      }
+    ],
+    "minimum-number-of-taps-to-open-to-water-a-garden": [
+      {
+        "classId": "class093",
+        "classTitle": "算法讲解093【必备】贪心经典题目专题5",
+        "bvid": "BV16Q4y1L7s9",
+        "startSec": 661,
+        "chapterTitle": "题目2：灌溉的最少水龙头数目",
+        "codePath": "src/class093/Code02_MinimumTaps.java"
+      }
+    ],
+    "string-transforms-into-another-string": [
+      {
+        "classId": "class093",
+        "classTitle": "算法讲解093【必备】贪心经典题目专题5",
+        "bvid": "BV16Q4y1L7s9",
+        "startSec": 1522,
+        "chapterTitle": "题目3：字符串转化问题",
+        "codePath": "src/class093/Code03_StringTransforms.java"
+      }
+    ],
+    "super-washing-machines": [
+      {
+        "classId": "class093",
+        "classTitle": "算法讲解093【必备】贪心经典题目专题5",
+        "bvid": "BV16Q4y1L7s9",
+        "startSec": 3649,
+        "chapterTitle": "题目5：超级洗衣机问题",
+        "codePath": "src/class093/Code05_SuperWashingMachines.java"
+      }
+    ],
+    "eliminate-maximum-number-of-monsters": [
+      {
+        "classId": "class094",
+        "classTitle": "算法讲解094【必备】贪心经典题目专题6",
+        "bvid": "BV1r5411q7UV",
+        "startSec": 0,
+        "chapterTitle": "题目1：消灭怪物的最大数量",
+        "codePath": "src/class094/Code01_EliminateMaximumMonsters.java"
+      }
+    ],
+    "largest-palindromic-number": [
+      {
+        "classId": "class094",
+        "classTitle": "算法讲解094【必备】贪心经典题目专题6",
+        "bvid": "BV1r5411q7UV",
+        "startSec": 500,
+        "chapterTitle": "题目2：最大回文数字",
+        "codePath": "src/class094/Code02_LargestPalindromicNumber.java"
+      }
+    ],
+    "maximum-average-pass-ratio": [
+      {
+        "classId": "class094",
+        "classTitle": "算法讲解094【必备】贪心经典题目专题6",
+        "bvid": "BV1r5411q7UV",
+        "startSec": 1503,
+        "chapterTitle": "题目3：最大平均通过率",
+        "codePath": "src/class094/Code03_MaximumAveragePassRatio.java"
+      }
+    ],
+    "minimum-cost-to-hire-k-workers": [
+      {
+        "classId": "class094",
+        "classTitle": "算法讲解094【必备】贪心经典题目专题6",
+        "bvid": "BV1r5411q7UV",
+        "startSec": 2084,
+        "chapterTitle": "题目4：雇佣k名工人的最低成本",
+        "codePath": "src/class094/Code04_MinimumCostToHireWorkers.java"
+      }
+    ],
+    "largest-component-size-by-common-factor": [
+      {
+        "classId": "class097",
+        "classTitle": "算法讲解097【必备】质数判断、质因子分解、质数筛",
+        "bvid": "BV1oK4y1z7ML",
+        "startSec": 2124,
+        "chapterTitle": "质因子分解题目-公因数的最大组件",
+        "codePath": "src/class097/Code03_PrimeFactors.java"
+      }
+    ],
+    "count-primes": [
+      {
+        "classId": "class097",
+        "classTitle": "算法讲解097【必备】质数判断、质因子分解、质数筛",
+        "bvid": "BV1oK4y1z7ML",
+        "startSec": 2832,
+        "chapterTitle": "质数筛-埃氏筛算法",
+        "codePath": "src/class097/Code04_EhrlichAndEuler.java"
+      },
+      {
+        "classId": "class097",
+        "classTitle": "算法讲解097【必备】质数判断、质因子分解、质数筛",
+        "bvid": "BV1oK4y1z7ML",
+        "startSec": 3472,
+        "chapterTitle": "质数筛-欧拉筛算法",
+        "codePath": "src/class097/Code04_EhrlichAndEuler.java"
+      },
+      {
+        "classId": "class097",
+        "classTitle": "算法讲解097【必备】质数判断、质因子分解、质数筛",
+        "bvid": "BV1oK4y1z7ML",
+        "startSec": 4380,
+        "chapterTitle": "如果只是计数-埃氏筛改进",
+        "codePath": "src/class097/Code04_EhrlichAndEuler.java"
+      }
+    ],
+    "climbing-stairs": [
+      {
+        "classId": "class098",
+        "classTitle": "算法讲解098【必备】快速幂、矩阵快速幂与两类问题",
+        "bvid": "BV13k4y1D7Dn",
+        "startSec": 2271,
+        "chapterTitle": "2、3、4，详解1维k阶的三道题目",
+        "codePath": "src/class098/Code03_ClimbingStairs.java"
+      }
+    ],
+    "n-th-tribonacci-number": [
+      {
+        "classId": "class098",
+        "classTitle": "算法讲解098【必备】快速幂、矩阵快速幂与两类问题",
+        "bvid": "BV13k4y1D7Dn",
+        "startSec": 2271,
+        "chapterTitle": "2、3、4，详解1维k阶的三道题目",
+        "codePath": "src/class098/Code04_TribonacciNumber.java"
+      }
+    ],
+    "domino-and-tromino-tiling": [
+      {
+        "classId": "class098",
+        "classTitle": "算法讲解098【必备】快速幂、矩阵快速幂与两类问题",
+        "bvid": "BV13k4y1D7Dn",
+        "startSec": 3574,
+        "chapterTitle": "5，瓷砖平铺，1维k阶结合打表技巧",
+        "codePath": "src/class098/Code05_DominoTromino.java"
+      }
+    ],
+    "count-vowels-permutation": [
+      {
+        "classId": "class098",
+        "classTitle": "算法讲解098【必备】快速幂、矩阵快速幂与两类问题",
+        "bvid": "BV13k4y1D7Dn",
+        "startSec": 4855,
+        "chapterTitle": "6，k维1阶实战，元音序列数量",
+        "codePath": "src/class098/Code06_CountVowelsPermutation.java"
+      }
+    ],
+    "student-attendance-record-ii": [
+      {
+        "classId": "class098",
+        "classTitle": "算法讲解098【必备】快速幂、矩阵快速幂与两类问题",
+        "bvid": "BV13k4y1D7Dn",
+        "startSec": 5923,
+        "chapterTitle": "7，k维1阶实战，学生出勤记录",
+        "codePath": "src/class098/Code07_StudentAttendanceRecordII.java"
+      }
+    ],
+    "number-of-music-playlists": [
+      {
+        "classId": "class099",
+        "classTitle": "算法讲解099【扩展】 逆元和除法同余、容斥原理",
+        "bvid": "BV1SW4y1F7Tq",
+        "startSec": 5727,
+        "chapterTitle": "容斥+公式化简：播放列表的数量",
+        "codePath": "src/class099/Code06_NumberOfMusicPlaylists.java"
+      }
+    ],
+    "find-the-index-of-the-first-occurrence-in-a-string": [
+      {
+        "classId": "class100",
+        "classTitle": "算法讲解100【扩展】 KMP算法原理和代码详解",
+        "bvid": "BV19Q4y1c7ko",
+        "startSec": 3941,
+        "chapterTitle": "代码讲解+时间复杂度证明",
+        "codePath": "src/class100/Code01_KMP.java"
+      }
+    ],
+    "subtree-of-another-tree": [
+      {
+        "classId": "class100",
+        "classTitle": "算法讲解100【扩展】 KMP算法原理和代码详解",
+        "bvid": "BV19Q4y1c7ko",
+        "startSec": 5039,
+        "chapterTitle": "附加题目：判断子树",
+        "codePath": "src/class100/Code02_SubtreeOfAnotherTree.java"
       }
     ]
   }
