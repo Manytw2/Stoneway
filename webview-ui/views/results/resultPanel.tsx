@@ -3,7 +3,7 @@ import { useId, useState } from "react";
 import {
   DistributionChart,
   type DistributionBucket,
-} from "./DistributionChart";
+} from "./distributionChart";
 
 export interface ResultMetric {
   value: string;

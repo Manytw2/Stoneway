@@ -15,7 +15,7 @@ import {
   type PanelResult,
   type ResultComparison,
   type ResultMetric,
-} from "./ResultPanel";
+} from "./resultPanel";
 
 type ResultTab = "cases" | "test" | "submit";
 

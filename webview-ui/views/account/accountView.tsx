@@ -3,8 +3,8 @@ import type { AccountMessage, AccountState } from "../../../src/webview/protocol
 import { ActionMenu, Frame } from "../../components/frame";
 import { Icon } from "../../components/icons";
 import { postAccount, useHostState } from "../../vscodeApi";
-import { ProfileCalendar } from "./ProfileCalendar";
-import { ProfileProgress, profileNumbers } from "./ProfileProgress";
+import { ProfileCalendar } from "./profileCalendar";
+import { ProfileProgress, profileNumbers } from "./profileProgress";
 
 function ProfileIdentity({ state }: { state: AccountState }) {
   const { profile, profileUrl, user } = state;

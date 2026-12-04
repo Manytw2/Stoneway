@@ -5,7 +5,7 @@ import { ActionMenu, Frame } from "../../components/frame";
 import { Icon } from "../../components/icons";
 import { problemDescription } from "../../components/problemDescription";
 import { openLink, postSidebar, useHostState } from "../../vscodeApi";
-import { ProblemActions } from "./ProblemActions";
+import { ProblemActions } from "./problemActions";
 
 const solvedState = 1;
 const attemptedState = 2;

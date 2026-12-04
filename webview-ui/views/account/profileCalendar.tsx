@@ -3,7 +3,7 @@ import type { SubmissionCalendar } from "../../../src/account/types";
 import type { AccountCalendarState } from "../../../src/webview/protocol/account";
 import { Icon } from "../../components/icons";
 import { postAccount } from "../../vscodeApi";
-import { profileNumbers } from "./ProfileProgress";
+import { profileNumbers } from "./profileProgress";
 
 const dayMs = 86_400_000;
 const calendarKeyOffsets: Partial<Record<string, number>> = {
