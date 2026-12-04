@@ -6,7 +6,8 @@ import { LeetCodeApp, UserStatus } from "../../shared";
 import { getLeetCodeApp, getLeetCodeEndpoint } from "../../utils/settingUtils";
 import { AccountCalendarState, AccountCommand, AccountMessage, AccountState, readAccountAction } from "../protocol/account";
 import { openLeetCodeLink } from "./openLeetCodeLink";
-import { renderWebviewHtml } from "./renderWebviewHtml";
+import { WebviewPanel } from "./webviewPanel";
+import type { WebviewPanelManager } from "./webviewPanelManager";
 
 const accountCommands: Record<AccountCommand, string> = {
     signout: "stoneway.signout",
@@ -17,11 +18,11 @@ const accountCommands: Record<AccountCommand, string> = {
 type ProfileRequest = { user: string; loading: boolean; profile?: AccountProfile };
 type CalendarRequest = { user: string; state: AccountCalendarState };
 
-export class AccountPanel implements vscode.Disposable {
+export class AccountPanel extends WebviewPanel {
     public static readonly viewType = "stoneway.loginStatus";
-    private panel?: vscode.WebviewPanel;
-    private pendingLock = false;
-    private requestedViewColumn = vscode.ViewColumn.Beside;
+    public readonly viewType = AccountPanel.viewType;
+    protected readonly title = "登录状态";
+    protected readonly entry = "account";
     private accountEndpoint = this.endpoint();
     private loading = true;
     private busy?: AccountState["busy"];
@@ -30,7 +31,8 @@ export class AccountPanel implements vscode.Disposable {
     private calendarRequest?: CalendarRequest;
     private readonly subscription: vscode.Disposable;
 
-    public constructor(private readonly extensionUri: vscode.Uri, ready: Promise<void>) {
+    public constructor(extensionUri: vscode.Uri, ready: Promise<void>, manager: WebviewPanelManager) {
+        super(extensionUri, manager);
         const updateAccount = () => {
             this.accountEndpoint = this.endpoint();
             this.profileRequest = undefined;
@@ -51,96 +53,21 @@ export class AccountPanel implements vscode.Disposable {
         void ready.then(() => this.finishLoading(), (error: Error) => this.finishLoading(error.message));
     }
 
-    public get viewColumn(): vscode.ViewColumn | undefined {
-        return this.panel?.viewColumn;
-    }
-
-    public open(viewColumn = vscode.ViewColumn.Beside): void {
-        this.requestedViewColumn = viewColumn;
-        if (this.panel) {
-            this.pendingLock = true;
-            this.panel.reveal(this.panel.viewColumn);
-            if (this.panel.active) {
-                this.pendingLock = false;
-                void this.lockOwnEditorGroup(this.panel, this.panel.viewColumn ?? viewColumn);
-            }
-            if (!this.profileRequest?.loading) {
-                this.profileRequest = undefined;
-            }
-            this.postState(true);
-            return;
-        }
-        const root = vscode.Uri.joinPath(this.extensionUri, "out", "webview");
-        const panel = vscode.window.createWebviewPanel(AccountPanel.viewType, "登录状态", viewColumn, {
-            enableScripts: true,
-            localResourceRoots: [root],
-        });
-        this.attachPanel(panel, viewColumn, true);
-    }
-
-    public restore(panel: vscode.WebviewPanel): void {
-        if (this.panel) {
-            panel.dispose();
-            this.panel.reveal(this.panel.viewColumn);
-            return;
-        }
-        const root = vscode.Uri.joinPath(this.extensionUri, "out", "webview");
-        panel.title = "登录状态";
-        panel.webview.options = {
-            enableScripts: true,
-            localResourceRoots: [root],
-        };
-        this.attachPanel(panel, panel.viewColumn ?? vscode.ViewColumn.Beside, false);
-    }
-
-    private attachPanel(panel: vscode.WebviewPanel, viewColumn: vscode.ViewColumn, lockGroup: boolean): void {
-        this.panel = panel;
-        this.pendingLock = lockGroup;
-        const messageSubscription = panel.webview.onDidReceiveMessage((message: unknown) => this.receive(message));
-        const viewStateSubscription = panel.onDidChangeViewState((event) => {
-            if (event.webviewPanel.active && this.pendingLock) {
-                this.pendingLock = false;
-                void this.lockOwnEditorGroup(event.webviewPanel, this.requestedViewColumn);
-            }
-        });
-        panel.onDidDispose(() => {
-            messageSubscription.dispose();
-            viewStateSubscription.dispose();
-            if (this.panel === panel) {
-                this.panel = undefined;
-                this.pendingLock = false;
-                this.profileRequest = undefined;
-                this.calendarRequest = undefined;
-            }
-        });
-        panel.webview.html = renderWebviewHtml(panel.webview, this.extensionUri, "account");
-        if (lockGroup && panel.active) {
-            this.pendingLock = false;
-            void this.lockOwnEditorGroup(panel, viewColumn);
-        }
-    }
-
     public dispose(): void {
-        this.panel?.dispose();
+        super.dispose();
         this.subscription.dispose();
     }
 
-    private async lockOwnEditorGroup(panel: vscode.WebviewPanel, requestedColumn: vscode.ViewColumn): Promise<void> {
-        if (!panel.active) {
-            return;
+    protected onReveal(): void {
+        if (!this.profileRequest?.loading) {
+            this.profileRequest = undefined;
         }
-        const tabGroups = (vscode.window as unknown as {
-            tabGroups?: { activeTabGroup?: { tabs?: readonly unknown[] } };
-        }).tabGroups;
-        const tabCount = tabGroups?.activeTabGroup?.tabs?.length;
-        if (typeof tabCount === "number" ? tabCount !== 1 : requestedColumn !== vscode.ViewColumn.Beside) {
-            return;
-        }
-        try {
-            await vscode.commands.executeCommand("workbench.action.lockEditorGroup");
-        } catch {
-            // Older VS Code versions do not support locking editor groups.
-        }
+        this.postState(true);
+    }
+
+    protected onPanelDisposed(): void {
+        this.profileRequest = undefined;
+        this.calendarRequest = undefined;
     }
 
     private endpoint(): LeetCodeApp {
@@ -196,7 +123,7 @@ export class AccountPanel implements vscode.Disposable {
             calendar: profileUrl ? this.calendarRequest?.state : undefined,
         };
         const message: AccountMessage = { type: "state", state };
-        void this.panel.webview.postMessage(message);
+        this.postMessage(message);
     }
 
     private async loadProfile(user: string): Promise<void> {
@@ -233,7 +160,7 @@ export class AccountPanel implements vscode.Disposable {
         }
     }
 
-    private async receive(message: unknown): Promise<void> {
+    protected async onMessage(message: unknown): Promise<void> {
         const action = readAccountAction(message);
         if (!action) {
             return;

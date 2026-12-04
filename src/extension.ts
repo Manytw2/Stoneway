@@ -27,8 +27,9 @@ import TrackData from "./utils/trackingUtils";
 import { DialogType, promptForOpenOutputChannel } from "./utils/uiUtils";
 import { AccountPanel } from "./webview/host/accountPanel";
 import { PracticeSession } from "./webview/host/practiceSession";
-import { resultsPanel } from "./webview/host/resultsPanel";
+import { ResultsPanel } from "./webview/host/resultsPanel";
 import { SidebarViewProvider } from "./webview/host/sidebarViewProvider";
+import { WebviewPanelManager } from "./webview/host/webviewPanelManager";
 
 const loginStatusCommands = [
     "stoneway.showLoginStatus",
@@ -47,9 +48,10 @@ export async function activate(context: vscode.ExtensionContext): Promise<void> 
     const details = createProblemDetails(ready);
     const { loadJavaTemplate } = createJavaTemplate(ready);
     const sidebar = new SidebarViewProvider(context.extensionUri, practice, details, ready);
-    const accountPanel = new AccountPanel(context.extensionUri, ready);
-    const showLoginStatus = () => accountPanel.open(resultsPanel.viewColumn);
-    resultsPanel.initialize(context.extensionUri, practice, details);
+    const panelManager = new WebviewPanelManager();
+    const accountPanel = new AccountPanel(context.extensionUri, ready, panelManager);
+    const resultsPanel = new ResultsPanel(context.extensionUri, practice, details, panelManager);
+    const showLoginStatus = () => accountPanel.open();
     registerProblemAnnotation(context, {
         getBrowsedProblem: () => practice.browsedProblem,
         getProblem: (app, id) => practice.getProblem(app, id),
@@ -61,15 +63,13 @@ export async function activate(context: vscode.ExtensionContext): Promise<void> 
         practice,
         sidebar,
         accountPanel,
+        resultsPanel,
         vscode.window.registerWebviewViewProvider("stoneway.practice", sidebar),
-        vscode.window.registerWebviewPanelSerializer(AccountPanel.viewType, {
-            deserializeWebviewPanel: async (panel) => {
-                accountPanel.restore(panel);
-            },
-        }),
+        panelManager.registerSerializers(),
+        panelManager.registerLayoutGuard(),
         vscode.commands.registerCommand("stoneway.openPractice", async () => {
             await vscode.commands.executeCommand("stoneway.practice.focus");
-            resultsPanel.open(accountPanel.viewColumn);
+            resultsPanel.open();
         }),
         vscode.commands.registerCommand("stoneway.signin", showLoginStatus),
         ...loginStatusCommands.map((command) => vscode.commands.registerCommand(command, showLoginStatus)),
@@ -104,7 +104,6 @@ export async function activate(context: vscode.ExtensionContext): Promise<void> 
 
         context.subscriptions.push(
             outputChannel,
-            resultsPanel,
             problemCatalog,
             vscode.commands.registerCommand("stoneway.deleteCache", () => cache.deleteCache()),
             vscode.commands.registerCommand("stoneway.toggleLeetCodeCn", switchSite),

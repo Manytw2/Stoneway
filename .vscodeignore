@@ -12,9 +12,11 @@ tsconfig.json
 tslint.json
 AGENTS.md
 **/*.gif
+**/.DS_Store
 ACKNOWLEDGEMENTS.md
 docs
 .github
 video_assets/**
 video_output/**
 voice_assets/**
+**/.DS_Store

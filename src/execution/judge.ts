@@ -2,7 +2,7 @@ import { setTimeout } from "timers";
 import type { LeetCodeClient } from "../client/httpClient";
 import { resolveExecutionQuestion } from "../problems/problemDetails";
 import type { ExecutionReady } from "./prepareExecution";
-import type { ExecutionContext } from "./types";
+import type { DistributionBin, ExecutionContext, MetricDistribution } from "./types";
 
 type JudgeOutput = string | string[];
 
@@ -11,6 +11,8 @@ export type JudgeResult = {
     status_msg: string;
     run_success?: boolean;
     lang?: string;
+    elapsed_time?: number;
+    memory?: number;
     status_runtime?: string;
     runtime_percentile?: number;
     status_memory?: string;
@@ -30,7 +32,14 @@ export type JudgeResult = {
     std_output?: JudgeOutput;
 };
 
-export type JudgeReceipt = { actual: JudgeResult; expected?: JudgeResult; input?: string };
+export type JudgeReceipt = {
+    actual: JudgeResult;
+    expected?: JudgeResult;
+    input?: string;
+    submissionId?: number;
+    runtimeDistribution?: MetricDistribution;
+    memoryDistribution?: MetricDistribution;
+};
 
 type JudgeTask = { interpret_id?: string; interpret_expected_id?: string; submission_id?: number; error?: string };
 
@@ -75,7 +84,137 @@ export async function runJudge(
         pollJudge(client, id, referer),
         testing && task.interpret_expected_id ? pollJudge(client, task.interpret_expected_id, referer) : undefined,
     ]);
-    return { actual, expected, input };
+    const distributions = !testing && task.submission_id && actual.status_msg === "Accepted" && actual.run_success !== false
+        ? await fetchSubmissionDistributions(client, task.submission_id, referer, actual)
+        : undefined;
+    return {
+        actual,
+        expected,
+        input,
+        submissionId: task.submission_id,
+        runtimeDistribution: distributions?.runtime,
+        memoryDistribution: distributions?.memory,
+    };
+}
+
+type RuntimeDistributionResponse = {
+    runtime_distribution_formatted?: string;
+    distribution?: Array<[string | number, number]>;
+};
+
+type MemoryDistributionResponse = {
+    memory_distribution_formatted?: string;
+    distribution?: Array<[string | number, number]>;
+};
+
+type SubmissionDetailCom = {
+    submissionDetails?: {
+        runtimeDistribution?: string;
+        memoryDistribution?: string;
+    };
+};
+
+const submissionDetailQueryCom = `
+query submissionDetails($submissionId: Int!) {
+    submissionDetails(submissionId: $submissionId) {
+        runtimeDistribution
+        memoryDistribution
+    }
+}`;
+
+async function fetchSubmissionDistributions(
+    client: LeetCodeClient,
+    submissionId: number,
+    referer: string,
+    actual: JudgeResult,
+): Promise<{ runtime?: MetricDistribution; memory?: MetricDistribution } | undefined> {
+    try {
+        const runtimeMs = parseRuntimeMs(actual);
+        const memoryKb = parseMemoryKb(actual);
+        if (client.app === "leetcode.cn") {
+            const [rtRes, memRes] = await Promise.all([
+                client.request<RuntimeDistributionResponse>(
+                    `/submissions/api/runtime_distribution/${encodeURIComponent(String(submissionId))}/`,
+                    { referer, requireAuth: true },
+                ).catch(() => undefined),
+                client.request<MemoryDistributionResponse>(
+                    `/submissions/api/memory_distribution/${encodeURIComponent(String(submissionId))}/`,
+                    { referer, requireAuth: true },
+                ).catch(() => undefined),
+            ]);
+            return {
+                runtime: parseDistribution(rtRes?.runtime_distribution_formatted ?? rtRes, "runtime", runtimeMs),
+                memory: parseDistribution(memRes?.memory_distribution_formatted ?? memRes, "memory", memoryKb),
+            };
+        }
+        const data = await client.graphql<SubmissionDetailCom>(
+            submissionDetailQueryCom,
+            { submissionId },
+            { referer, requireAuth: true, allowPartialData: true },
+        );
+        return {
+            runtime: parseDistribution(data.submissionDetails?.runtimeDistribution, "runtime", runtimeMs),
+            memory: parseDistribution(data.submissionDetails?.memoryDistribution, "memory", memoryKb),
+        };
+    } catch {
+        return undefined;
+    }
+}
+
+function parseDistribution(
+    raw: string | { distribution?: Array<[string | number, number]> } | undefined,
+    kind: "runtime" | "memory",
+    currentValue?: number,
+): MetricDistribution | undefined {
+    if (!raw) {
+        return undefined;
+    }
+    try {
+        const parsed = typeof raw === "string"
+            ? JSON.parse(raw) as { distribution?: Array<[string | number, number]> }
+            : raw;
+        if (!Array.isArray(parsed.distribution) || !parsed.distribution.length) {
+            return undefined;
+        }
+        const bins: DistributionBin[] = [];
+        for (const entry of parsed.distribution) {
+            if (!Array.isArray(entry) || entry.length < 2) {
+                continue;
+            }
+            const value = Number(entry[0]);
+            const percentage = Number(entry[1]);
+            if (!Number.isFinite(value) || !Number.isFinite(percentage)) {
+                continue;
+            }
+            const label = kind === "runtime"
+                ? `${Math.round(value)} ms`
+                : `${(value / 1024).toFixed(1)} MB`;
+            bins.push({ value, label, percentage });
+        }
+        return bins.length ? { bins, currentValue } : undefined;
+    } catch {
+        return undefined;
+    }
+}
+
+function parseRuntimeMs(result: JudgeResult): number | undefined {
+    if (typeof result.elapsed_time === "number" && Number.isFinite(result.elapsed_time)) {
+        return result.elapsed_time;
+    }
+    const match = result.status_runtime?.match(/([\d.]+)/);
+    return match ? Number(match[1]) : undefined;
+}
+
+function parseMemoryKb(result: JudgeResult): number | undefined {
+    if (typeof result.memory === "number" && Number.isFinite(result.memory)) {
+        return result.memory / 1000;
+    }
+    const match = result.status_memory?.match(/([\d.]+)\s*(MB|KB)/i);
+    if (!match) {
+        return undefined;
+    }
+    const value = Number(match[1]);
+    return match[2].toUpperCase() === "MB" ? value * 1024 : value;
 }
 
 async function startJudge(client: LeetCodeClient, path: string, referer: string, data: unknown): Promise<JudgeTask> {

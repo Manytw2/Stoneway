@@ -1,31 +1,18 @@
-<div align="center">
-  <img src="./resources/icons/stoneway.png" alt="Stoneway Logo" width="120" height="120" />
-  <h1>Stoneway</h1>
-  <p>把力扣搬进你的 VS Code —— 沉浸式本地算法练习台，不再切回浏览器。</p>
+![Stoneway Logo](./resources/icons/stoneway.png)
 
-  <p>
-    <a href="https://github.com/Manytw2/stoneway/releases">
-      <img src="https://img.shields.io/github/v/release/Manytw2/stoneway?include_prereleases&label=Release" alt="Release" />
-    </a>
-    <a href="https://code.visualstudio.com/">
-      <img src="https://img.shields.io/badge/VS%20Code-%3E%3D%201.57.0-007ACC?logo=visual-studio-code" alt="VS Code >= 1.57.0" />
-    </a>
-    <a href="./LICENSE">
-      <img src="https://img.shields.io/badge/License-MIT-green.svg" alt="MIT License" />
-    </a>
-  </p>
+# Stoneway
 
-  <p>
-    <a href="#核心特性">核心特性</a> ·
-    <a href="#界面展示">界面展示</a> ·
-    <a href="#快速上手">快速上手</a> ·
-    <a href="#roadmap">Roadmap</a> ·
-    <a href="#本地开发">本地开发</a> ·
-    <a href="#致谢与协议">致谢与协议</a>
-  </p>
-</div>
+把力扣搬进你的 VS Code —— 沉浸式本地算法练习台，不再切回浏览器。
+
+![VS Code Marketplace Version](https://img.shields.io/visual-studio-marketplace/v/Manytw2.stoneway?label=VS%20Code%20Marketplace&logo=visual-studio-code) [](https://marketplace.visualstudio.com/items?itemName=Manytw2.stoneway)![VS Code Marketplace Installs](https://img.shields.io/visual-studio-marketplace/i/Manytw2.stoneway?label=Installs)[ ](https://marketplace.visualstudio.com/items?itemName=Manytw2.stoneway)![Release](https://img.shields.io/github/v/release/Manytw2/stoneway?include_prereleases&label=Release)[ ](https://marketplace.visualstudio.com/items?itemName=Manytw2.stoneway)![MIT License](https://img.shields.io/badge/License-MIT-green.svg)[
+
+[核心特性](#核心特性) · [界面展示](#界面展示) · [快速上手](#快速上手) · [本地开发](#本地开发) · [致谢与协议](#致谢与协议)
+
+![Stoneway 的三栏练习界面，左侧为题面，中间为 Java 编辑器，右侧为用例与结果](https://raw.githubusercontent.com/Manytw2/stoneway/main/docs/images/hero.png)
 
 ---
+
+
 
 ## 为什么做 Stoneway？
 
@@ -35,41 +22,46 @@
 
 ## 核心特性
 
-- **沉浸式题库与题面**：在左侧「算法练习」面板直接搜索、筛选、切题或粘贴题目链接；登录力扣中国站后支持点赞与调整所属题单。
-- **零侵入关联题目**：查题与切题不会擅自修改你的文件。确认题目后，在 Java 文件顶部按 `⌘.`（Windows/Linux 为 `Ctrl+.`）选择「补齐力扣题目注释」，一键生成 `@lc` 标记完成绑定。
-- **一体化试跑与提交**：右侧「用例与结果」面板内置默认用例与平台样例；在原生编辑器触发 `Test` 试跑或 `Submit` 正式提交，直接在面板内查看完整运行反馈。
-- **清爽的站点与账号管理**：标题栏直观展示当前站点与登录状态，可在「登录状态」面板中分别粘贴两个 Cookie 值，或粘贴完整 Cookie / cURL 快速登录。站点与文件来源不一致时自动提醒。
+
+| 功能      | 在 Stoneway 中怎么用                                                |
+| ------- | -------------------------------------------------------------- |
+| 查题与读题   | 在左侧「算法练习」搜索、筛选题目或粘贴题目链接。登录力扣中国站后可点赞和调整所属题单。                    |
+| 按需关联题目  | 选定题目后，用 Quick Fix 给现有 Java 文件补上 `@lc` 标记。                      |
+| 试跑与提交   | 在编辑器里点击 `Test` 或 `Submit`，在右侧「用例与结果」切换样例、查看运行反馈。               |
+| 配套讲解与课件 | 部分题目的题面提供「左神讲解」和「课件代码」入口，可以跳到 B 站对应的讲解时间点或查看课件源码。              |
+| 站点与账号   | 从标题栏查看当前站点和登录状态。在「登录状态」面板粘贴 Cookie 或 cURL 登录。站点与文件来源不一致时会收到提醒。 |
+
+
+
 
 ## 界面展示
 
-> 即将补充主界面与试跑提交流程截图 / 演示动图。
 
-<!--
-![Stoneway 主界面](./docs/images/preview.png)
--->
+
+### 给现有 Java 文件关联题目
+
+选好题目后，在 Java 文件顶部点击灯泡或按 `⌘.`（Windows/Linux 为 `Ctrl+.`），选择「补齐力扣题目注释」。
+
+![在 Java 文件中通过 Quick Fix 补齐力扣题目注释](https://raw.githubusercontent.com/Manytw2/stoneway/main/docs/images/demo-bind.gif)
+
+### 在编辑器里试跑与提交
+
+点击 `Test` 对照实际输出和预期结果，再点击 `Submit` 正式提交。在右侧「用例与结果」查看通过用例数、运行耗时和内存占用。
+
+![依次点击 Test 和 Submit，在用例与结果面板查看试跑和正式评测结果](https://raw.githubusercontent.com/Manytw2/stoneway/main/docs/images/demo-run.gif)
+
+### 从题面打开对应讲解
+
+在「爱吃香蕉的珂珂」题面点击「左神讲解」，浏览器会打开 B 站对应课程的讲解片段。
+
+![从爱吃香蕉的珂珂题面跳转到 B 站对应的讲解片段](https://raw.githubusercontent.com/Manytw2/stoneway/main/docs/images/demo-course.gif)
 
 ## 快速上手
 
 1. 在 VS Code 扩展市场搜索 **Stoneway** 并安装（或从 [Releases](https://github.com/Manytw2/stoneway/releases) 下载 `.vsix` 手动安装）。
 2. 打开命令面板执行 **打开算法练习界面**，或直接点击编辑器标题栏的入口图标。
-3. 点击标题栏的账号图标打开右侧「登录状态」面板，按指引在 Chrome 中登录当前站点。在 Chrome 开发者工具中打开 **Application（应用）→ Cookies → 当前站点**，用 **Filter（筛选）** 分别找到 `LEETCODE_SESSION` 和 `csrftoken`。在面板的下拉菜单中依次选中这两个字段，粘贴各自的 `Value`，然后点击「登录」。已有完整 Cookie 或 cURL 时，选择「完整 Cookie / cURL」直接粘贴。
 
-## Roadmap
 
-- [ ] **免费体系课一键联动**：接入 B 站左程云（左神）的免费算法体系课程映射，在题面提供一键直达对应讲解视频的入口，打通「免费系统学 + VS Code 本地练」的闭环，也希望能把这套高质量免费课程安利给更多人。
-- [ ] 更完善的跨语言支持与自定义模板。
-
-## 本地开发
-
-需要 Node.js 22+，在仓库根目录执行：
-
-```bash
-npm ci
-npm --prefix webview-ui ci
-```
-
-- 在 VS Code 中打开仓库，按 `F5` 启动扩展开发宿主即可调试。
-- 运行 `npm run build` 可在 `release/` 目录下打包生成 `.vsix` 安装包。
 
 ## 写在后面
 

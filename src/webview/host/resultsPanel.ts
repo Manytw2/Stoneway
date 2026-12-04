@@ -9,28 +9,34 @@ import { getLeetCodeApp } from "../../utils/settingUtils";
 import { readResultsAction, ResultsMessage, ResultsState } from "../protocol/results";
 import { openLeetCodeLink } from "./openLeetCodeLink";
 import type { PracticeSession } from "./practiceSession";
-import { renderWebviewHtml } from "./renderWebviewHtml";
+import { WebviewPanel } from "./webviewPanel";
+import type { WebviewPanelManager } from "./webviewPanelManager";
 
-export class ResultsPanel implements vscode.Disposable, ExecutionOutput {
-    private panel?: vscode.WebviewPanel;
-    private extensionUri?: vscode.Uri;
-    private session?: PracticeSession;
-    private details?: Pick<ProblemDetailsLoader, "loadId">;
+export class ResultsPanel extends WebviewPanel implements ExecutionOutput {
+    public static readonly viewType = "stoneway.submission";
+    public readonly viewType = ResultsPanel.viewType;
+    protected readonly title = "用例与结果";
+    protected readonly entry = "results";
+    protected readonly preserveFocus = true;
+    protected readonly retainContextWhenHidden = true;
+
     private document?: vscode.TextDocument;
     private file?: PracticeFile;
     private error?: string;
     private readonly subscriptions: vscode.Disposable[] = [];
-    private panelSubscriptions: vscode.Disposable[] = [];
     private readonly reports = new Map<string, ExecutionReport>();
     private readonly latestReports = new Map<string, ExecutionReport>();
     private readonly running = new Map<string, ExecutionContext>();
     private readonly latestRequests = new Map<string, string>();
     private loadVersion = 0;
 
-    public initialize(extensionUri: vscode.Uri, session: PracticeSession, details: Pick<ProblemDetailsLoader, "loadId">): void {
-        this.extensionUri = extensionUri;
-        this.session = session;
-        this.details = details;
+    public constructor(
+        extensionUri: vscode.Uri,
+        private readonly session: PracticeSession,
+        private readonly details: Pick<ProblemDetailsLoader, "loadId">,
+        manager: WebviewPanelManager,
+    ) {
+        super(extensionUri, manager);
         this.subscriptions.push(
             session.onDidChange(() => this.postState()),
             vscode.window.onDidChangeActiveTextEditor((editor) => this.rememberEditor(editor)),
@@ -51,44 +57,8 @@ export class ResultsPanel implements vscode.Disposable, ExecutionOutput {
         this.rememberEditor(vscode.window.activeTextEditor);
     }
 
-    public get viewColumn(): vscode.ViewColumn | undefined {
-        return this.panel?.viewColumn;
-    }
-
-    public open(viewColumn = vscode.ViewColumn.Beside): void {
-        if (this.panel) {
-            this.panel.reveal(this.panel.viewColumn, true);
-            this.postState();
-            return;
-        }
-        if (!this.extensionUri) {
-            return;
-        }
-        const root = vscode.Uri.joinPath(this.extensionUri, "out", "webview");
-        const panel = vscode.window.createWebviewPanel("stoneway.submission", "用例与结果", {
-            viewColumn,
-            preserveFocus: true,
-        }, {
-            enableScripts: true,
-            retainContextWhenHidden: true,
-            localResourceRoots: [root],
-        });
-        this.panel = panel;
-        this.panelSubscriptions.push(
-            panel.webview.onDidReceiveMessage((message: unknown) => this.receive(message)),
-            panel.onDidDispose(() => {
-                this.panel = undefined;
-                for (const subscription of this.panelSubscriptions) {
-                    subscription.dispose();
-                }
-                this.panelSubscriptions = [];
-            }),
-        );
-        panel.webview.html = renderWebviewHtml(panel.webview, this.extensionUri, "results");
-    }
-
     public refreshProblem(): void {
-        if (this.document && this.file && this.error && !this.session?.getProblem(this.file.app, this.file.problemId)) {
+        if (this.document && this.file && this.error && !this.session.getProblem(this.file.app, this.file.problemId)) {
             this.rememberDocument(this.document, true);
         }
     }
@@ -115,11 +85,15 @@ export class ResultsPanel implements vscode.Disposable, ExecutionOutput {
     }
 
     public dispose(): void {
-        this.panel?.dispose();
+        super.dispose();
         for (const subscription of this.subscriptions) {
             subscription.dispose();
         }
         this.subscriptions.length = 0;
+    }
+
+    protected onReveal(): void {
+        this.postState();
     }
 
     private rememberEditor(editor?: vscode.TextEditor): void {
@@ -181,7 +155,7 @@ export class ResultsPanel implements vscode.Disposable, ExecutionOutput {
             error: this.error,
         };
         const message: ResultsMessage = { type: "state", state };
-        void this.panel?.webview.postMessage(message);
+        this.postMessage(message);
     }
 
     private requestKey(context: ExecutionContext): string {
@@ -192,7 +166,7 @@ export class ResultsPanel implements vscode.Disposable, ExecutionOutput {
         return `${file.uri}/${file.app}/${file.problemId}`;
     }
 
-    private async receive(message: unknown): Promise<void> {
+    protected async onMessage(message: unknown): Promise<void> {
         const action = readResultsAction(message);
         if (!action) {
             return;
@@ -201,11 +175,9 @@ export class ResultsPanel implements vscode.Disposable, ExecutionOutput {
             this.postState();
         } else if (action.type === "selectCase" && this.file
             && action.app === this.file.app && action.problemId === this.file.problemId) {
-            this.session?.selectCase(this.file.app, this.file.problemId, action.index);
+            this.session.selectCase(this.file.app, this.file.problemId, action.index);
         } else if (action.type === "openExternal") {
             await openLeetCodeLink(action.url);
         }
     }
 }
-
-export const resultsPanel = new ResultsPanel();

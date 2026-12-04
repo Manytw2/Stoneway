@@ -1,54 +1,165 @@
 import { useState } from "react";
-import type { ExecutionReport } from "../../../src/execution/types";
-import type { ResultsMessage, ResultsState } from "../../../src/webview/protocol/results";
+import type {
+  ExecutionReport,
+  MetricDistribution,
+} from "../../../src/execution/types";
+import type {
+  ResultsMessage,
+  ResultsState,
+} from "../../../src/webview/protocol/results";
 import { Frame } from "../../components/frame";
 import { Icon } from "../../components/icons";
 import { postResults, useHostState } from "../../vscodeApi";
+import {
+  ResultPanel,
+  type PanelResult,
+  type ResultComparison,
+  type ResultMetric,
+} from "./ResultPanel";
 
 type ResultTab = "cases" | "test" | "submit";
-function ResultReport({ report }: { report: ExecutionReport }) {
-  const firstMessage = report.messages[0];
-  const tone = /^Accepted|通过/i.test(firstMessage ?? "")
-    ? "accepted"
-    : /Wrong|Error|Failed|Exceeded|错误|出错|失败/i.test(firstMessage ?? "")
-      ? "rejected"
-      : "neutral";
-  return (
-    <article className="plan-report">
-      <div className="plan-report-context">
-        <span>{report.kind === "test" ? "测试结果" : "提交结果"}</span>
-        <strong>
-          #{report.file.problemId} · {report.file.name}
-        </strong>
-      </div>
-      {firstMessage && <h2 className={tone}>{firstMessage}</h2>}
-      {report.messages.length > 1 && (
-        <ul className="plan-report-messages">
-          {report.messages.slice(1).map((message, index) => (
-            <li key={index}>{message}</li>
-          ))}
-        </ul>
-      )}
-      {report.error && (
-        <p className="plan-error" role="alert">
-          {report.error}
-        </p>
-      )}
-      {Object.entries(report.sections).map(([label, values]) => (
-        <section className="plan-report-section" key={label}>
-          <h3>{label}</h3>
-          {values.map((value, index) => (
-            <pre key={index}>{value}</pre>
-          ))}
-        </section>
-      ))}
-      {report.kind === "test" && /Finished/i.test(firstMessage ?? "") && (
-        <p className="plan-result-note">
-          运行已结束；请对照实际输出与预期输出判断结果。
-        </p>
-      )}
-    </article>
-  );
+
+function splitMetricValue(raw?: string): { value: string; unit: string } {
+  if (!raw) {
+    return { value: "--", unit: "" };
+  }
+  const match = raw.trim().match(/^([\d.]+)\s*(.*)$/);
+  return match ? { value: match[1], unit: match[2] } : { value: raw, unit: "" };
+}
+
+function formatSubmitTime(
+  timestamp?: number,
+): { label: string; dateTime: string } | undefined {
+  if (!timestamp) {
+    return undefined;
+  }
+  const date = new Date(timestamp);
+  const pad = (n: number) => String(n).padStart(2, "0");
+  return {
+    label: `${date.getFullYear()}.${pad(date.getMonth() + 1)}.${pad(date.getDate())} ${pad(date.getHours())}:${pad(date.getMinutes())}`,
+    dateTime: date.toISOString(),
+  };
+}
+
+function findClosestBucketIndex(distribution?: MetricDistribution): number {
+  if (!distribution || distribution.currentValue === undefined || !distribution.bins.length) {
+    return -1;
+  }
+  const { bins, currentValue } = distribution;
+  let bestIndex = 0;
+  let bestDiff = Math.abs(bins[0].value - currentValue);
+  for (let i = 1; i < bins.length; i++) {
+    const diff = Math.abs(bins[i].value - currentValue);
+    if (diff < bestDiff) {
+      bestDiff = diff;
+      bestIndex = i;
+    }
+  }
+  return bestIndex;
+}
+
+function buildMetric(
+  rawValue: string | undefined,
+  percentile: number | undefined,
+  distribution: MetricDistribution | undefined,
+): ResultMetric | undefined {
+  if (!rawValue && percentile === undefined && !distribution?.bins.length) {
+    return undefined;
+  }
+  const { value, unit } = splitMetricValue(rawValue);
+  return {
+    value,
+    unit,
+    beatsPercent: percentile,
+    buckets: distribution?.bins.map((bin) => ({
+      label: bin.label,
+      percent: bin.percentage,
+    })),
+    currentBucketIndex: findClosestBucketIndex(distribution),
+  };
+}
+
+function buildComparison(report: ExecutionReport): ResultComparison | undefined {
+  if (
+    report.input === undefined &&
+    report.output === undefined &&
+    report.expected === undefined &&
+    report.stdout === undefined
+  ) {
+    return undefined;
+  }
+  return {
+    inputText: report.input,
+    output: report.output,
+    expected: report.expected,
+    stdout: report.stdout,
+  };
+}
+
+function toPanelResult(report: ExecutionReport): PanelResult {
+  const title = report.statusLabel || report.status;
+  const diagnostic = report.compileError || report.runtimeError;
+  const comparison = buildComparison(report);
+
+  if (report.kind === "test") {
+    return {
+      kind: "test",
+      passed: report.tone === "accepted",
+      neutral: report.tone === "neutral",
+      title,
+      runtimeText: report.runtime,
+      diagnostic,
+      error: report.error,
+      comparison,
+    };
+  }
+
+  const submittedAt = formatSubmitTime(report.submittedAt);
+  const language = report.lang
+    ? report.lang.charAt(0).toUpperCase() + report.lang.slice(1)
+    : undefined;
+
+  if (diagnostic) {
+    return {
+      kind: report.compileError ? "compile-error" : "runtime-error",
+      title,
+      diagnostic,
+      language,
+      submittedAt,
+    };
+  }
+
+  if (report.tone === "accepted") {
+    return {
+      kind: "accepted",
+      title,
+      language,
+      submittedAt,
+      passed: report.passedCases,
+      total: report.totalCases,
+      runtime: buildMetric(
+        report.runtime,
+        report.runtimePercentile,
+        report.runtimeDistribution,
+      ),
+      memory: buildMetric(
+        report.memory,
+        report.memoryPercentile,
+        report.memoryDistribution,
+      ),
+    };
+  }
+
+  return {
+    kind: "wrong-answer",
+    title,
+    language,
+    submittedAt,
+    passed: report.passedCases,
+    total: report.totalCases,
+    comparison,
+    error: report.error,
+  };
 }
 
 function ResultsView({ state }: { state: ResultsState }) {
@@ -169,7 +280,9 @@ function ResultsView({ state }: { state: ResultsState }) {
           </span>
         </div>
       ) : report ? (
-        <ResultReport report={report} />
+        <div className="plan-report">
+          <ResultPanel result={toPanelResult(report)} />
+        </div>
       ) : (
         <div className="plan-empty">
           <Icon name="terminal" size={26} />

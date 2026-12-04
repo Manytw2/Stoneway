@@ -37,7 +37,13 @@ export function registerProblemAnnotation(context: vscode.ExtensionContext, depe
     };
 
     context.subscriptions.push(vscode.commands.registerCommand(command, async (uri?: vscode.Uri, offered?: ProblemIdentity) => {
-        const editor = uri ? await vscode.window.showTextDocument(uri) : vscode.window.activeTextEditor;
+        const matchesUri = (candidate?: vscode.TextEditor): candidate is vscode.TextEditor =>
+            Boolean(candidate && uri && candidate.document.uri.toString() === uri.toString());
+        const editor = uri
+            ? (matchesUri(vscode.window.activeTextEditor) ? vscode.window.activeTextEditor : undefined)
+                ?? vscode.window.visibleTextEditors.find(matchesUri)
+                ?? await vscode.window.showTextDocument(uri)
+            : vscode.window.activeTextEditor;
         if (!editor || editor.document.languageId !== "java" || editor.document.uri.scheme !== "file") {
             void vscode.window.showInformationMessage("请先打开要补齐题目注释的 Java 文件。");
             return;
