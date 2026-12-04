@@ -4,7 +4,7 @@
 import { ConfigurationChangeEvent, Disposable, languages, workspace } from "vscode";
 import { problemCatalog } from "../problems/problemCatalog";
 import { hasStarShortcut } from "../utils/settingUtils";
-import { customCodeLensProvider, CustomCodeLensProvider } from "./customCodeLensProvider";
+import { customCodeLensProvider, CustomCodeLensProvider } from "./CustomCodeLensProvider";
 
 export class CodeLensController implements Disposable {
     private internalProvider: CustomCodeLensProvider;
