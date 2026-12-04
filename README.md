@@ -4,8 +4,14 @@
   <p>把力扣搬进你的 VS Code —— 沉浸式本地算法练习台，不再切回浏览器。</p>
 
   <p>
-    <a href="https://code.visualstudio.com/">
-      <img src="https://img.shields.io/badge/VS%20Code-%3E%3D%201.57.0-007ACC" alt="VS Code >= 1.57.0" />
+    <a href="https://marketplace.visualstudio.com/items?itemName=Manytw2.stoneway">
+      <img src="https://vsmarketplacebadges.dev/version-short/Manytw2.stoneway.svg" alt="VS Marketplace Version" />
+    </a>
+    <a href="https://marketplace.visualstudio.com/items?itemName=Manytw2.stoneway">
+      <img src="https://vsmarketplacebadges.dev/installs-short/Manytw2.stoneway.svg" alt="VS Marketplace Installs" />
+    </a>
+    <a href="https://github.com/Manytw2/Stoneway/releases">
+      <img src="https://img.shields.io/github/v/release/Manytw2/Stoneway?label=Release" alt="Release" />
     </a>
     <a href="./LICENSE">
       <img src="https://img.shields.io/badge/License-MIT-green.svg" alt="MIT License" />
