@@ -1,12 +1,25 @@
-![Stoneway Logo](./resources/icons/stoneway.png)
+<div align="center">
+  <img src="./resources/icons/stoneway.png" alt="Stoneway Logo" width="84" />
+  <h1>Stoneway</h1>
+  <p>把力扣搬进你的 VS Code —— 沉浸式本地算法练习台，不再切回浏览器。</p>
 
-# Stoneway
+  <p>
+    <a href="https://code.visualstudio.com/">
+      <img src="https://img.shields.io/badge/VS%20Code-%3E%3D%201.57.0-007ACC" alt="VS Code >= 1.57.0" />
+    </a>
+    <a href="./LICENSE">
+      <img src="https://img.shields.io/badge/License-MIT-green.svg" alt="MIT License" />
+    </a>
+  </p>
 
-把力扣搬进你的 VS Code —— 沉浸式本地算法练习台，不再切回浏览器。
-
-![VS Code Marketplace Version](https://img.shields.io/visual-studio-marketplace/v/Manytw2.stoneway?label=VS%20Code%20Marketplace&logo=visual-studio-code) [](https://marketplace.visualstudio.com/items?itemName=Manytw2.stoneway)![VS Code Marketplace Installs](https://img.shields.io/visual-studio-marketplace/i/Manytw2.stoneway?label=Installs)[ ](https://marketplace.visualstudio.com/items?itemName=Manytw2.stoneway)![Release](https://img.shields.io/github/v/release/Manytw2/stoneway?include_prereleases&label=Release)[ ](https://marketplace.visualstudio.com/items?itemName=Manytw2.stoneway)![MIT License](https://img.shields.io/badge/License-MIT-green.svg)[
-
-[核心特性](#核心特性) · [界面展示](#界面展示) · [快速上手](#快速上手) · [本地开发](#本地开发) · [致谢与协议](#致谢与协议)
+  <p>
+    <a href="#核心特性">核心特性</a> ·
+    <a href="#界面展示">界面展示</a> ·
+    <a href="#快速上手">快速上手</a> ·
+    <a href="#本地开发">本地开发</a> ·
+    <a href="#致谢与协议">致谢与协议</a>
+  </p>
+</div>
 
 ![Stoneway 的三栏练习界面，左侧为题面，中间为 Java 编辑器，右侧为用例与结果](https://raw.githubusercontent.com/Manytw2/stoneway/main/docs/images/hero.png)
 
